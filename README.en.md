@@ -1,0 +1,136 @@
+<div align="center">
+
+<a href="https://github.com/codeuserbelike"><img src="./assets/lang/es-off.svg" alt="Español" height="34"/></a>
+<a href="https://github.com/codeuserbelike/codeuserbelike/blob/main/README.en.md"><img src="./assets/lang/en-on.svg" alt="English" height="34"/></a>
+
+<br/><br/>
+
+<img src="./assets/hero.en.svg" alt="Orlando Mo Chen · Systems Engineering · Data Analytics · Backend · Cloud (AWS)" width="100%"/>
+
+<br/>
+
+[`about`](#about) · [`focus`](#focus) · [`stack`](#stack) · [`projects`](#projects) · [`certifications`](#certifications) · [`contact`](#contact)
+
+</div>
+
+<img src="./assets/divider.svg" width="100%" alt=""/>
+
+<a id="about"></a>
+
+## 01 · about me
+
+I'm a **Systems Engineering** student at the **University of Cartagena** (Colombia), close to completing my degree. I focus on **data analytics, backend engineering, machine learning, and process automation**, turning business problems and raw data into clear, measurable solutions.
+
+- **Now:** building applied financial and analytics projects (credit risk analysis, banking channel monitoring, customer churn prediction, and transactional REST APIs).
+- **Analytics & BI:** hands-on experience building Python ETL pipelines, SQL star schemas, automated Excel reports, and Power BI dashboards following **CRISP-DM**.
+- **Backend & Cloud:** building REST APIs with **Python (FastAPI)** and **Java (Spring Boot)**, JWT security, Docker, CI/CD with GitHub Actions, and certified **AWS Academy** training.
+- **Languages:** Spanish (native), Mandarin Chinese (native), English (intermediate B1).
+
+<img src="./assets/divider.svg" width="100%" alt=""/>
+
+<a id="focus"></a>
+
+## 02 · focus
+
+<div align="center">
+  <img src="./assets/pipeline.en.svg" alt="Workflow: Ingestion & SQL, ETL & Quality, Modeling & ML, BI & Reporting, APIs & Cloud" width="100%"/>
+</div>
+
+<br/>
+
+- **Data Analytics & BI:** KPI design, vintage analysis, anomaly detection, analytical SQL (CTEs & window functions), and executive reporting.
+- **Backend Development:** layered architecture, secure REST APIs (JWT, BCrypt, role-based access), relational & NoSQL databases, automated testing, and containers.
+- **Machine Learning & AI:** predictive modeling with `scikit-learn`, stratified cross-validation, business-driven threshold tuning, and Generative AI integrations.
+
+<img src="./assets/divider.svg" width="100%" alt=""/>
+
+<a id="stack"></a>
+
+## 03 · tech stack
+
+**Languages**
+
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![Java](https://img.shields.io/badge/Java_21-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
+![SQL](https://img.shields.io/badge/SQL-025E8C?style=for-the-badge&logo=postgresql&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
+
+**Analytics, BI & Machine Learning**
+
+![Power BI](https://img.shields.io/badge/Power_BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black)
+![pandas](https://img.shields.io/badge/pandas-150458?style=for-the-badge&logo=pandas&logoColor=white)
+![NumPy](https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white)
+![scikit-learn](https://img.shields.io/badge/scikit--learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white)
+![Jupyter](https://img.shields.io/badge/Jupyter-F37626?style=for-the-badge&logo=jupyter&logoColor=white)
+![Excel](https://img.shields.io/badge/Excel_/_openpyxl-217346?style=for-the-badge&logo=microsoftexcel&logoColor=white)
+
+**Backend, Databases & Frontend**
+
+![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white)
+![Spring Boot](https://img.shields.io/badge/Spring_Boot-6DB33F?style=for-the-badge&logo=springboot&logoColor=white)
+![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)
+![Vue.js](https://img.shields.io/badge/Vue.js-4FC08D?style=for-the-badge&logo=vuedotjs&logoColor=white)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-316192?style=for-the-badge&logo=postgresql&logoColor=white)
+![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
+![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white)
+
+**Cloud, DevOps & Tools**
+
+![AWS](https://img.shields.io/badge/AWS-232F3E?style=for-the-badge&logo=amazonwebservices&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
+![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=for-the-badge&logo=githubactions&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
+
+<img src="./assets/divider.svg" width="100%" alt=""/>
+
+<a id="projects"></a>
+
+## 04 · featured projects
+
+| # | Project | Focus | Core stack |
+|:-:|---|---|---|
+| `01` | [**analisis-riesgo-credito**](https://github.com/codeuserbelike/analisis-riesgo-credito) | Credit delinquency (`PAR30`/`PAR90`), vintage curves, roll-rate transition matrix, analytical SQL & automated Excel report | `Python` `SQL` `pandas` `openpyxl` |
+| `02` | [**monitoreo-canales-bancarios**](https://github.com/codeuserbelike/monitoreo-canales-bancarios) | Star-schema ETL, channel availability & P95 latency KPIs, daily anomaly detection (`3σ`), Excel & Power BI guide | `Python` `PostgreSQL` `Power BI` `SQL` |
+| `03` | [**prediccion-abandono-clientes**](https://github.com/codeuserbelike/prediccion-abandono-clientes) | Customer churn ML pipeline (CRISP-DM), stratified CV, business cost-benefit threshold & FastAPI inference endpoint | `Python` `scikit-learn` `FastAPI` `Jupyter` |
+| `04` | [**api-billetera-digital**](https://github.com/codeuserbelike/api-billetera-digital) | Transactional digital wallet REST API with JWT, roles, atomic transfers (`@Transactional`), Flyway, Docker & CI | `Java 21` `Spring Boot` `PostgreSQL` `Docker` |
+| `05` | [**park-net-backend**](https://github.com/codeuserbelike/park-net-backend) | Modular API for residential parking management & automated lottery with JWT, Repository pattern & threat modeling | `Python` `FastAPI` `MongoDB` `Vue.js` |
+
+<img src="./assets/divider.svg" width="100%" alt=""/>
+
+<a id="certifications"></a>
+
+## 05 · certifications & activity
+
+- **AWS Academy Graduate – Cloud Developing** · Amazon Web Services (AWS) · `2026`
+- **AWS Academy Graduate – Cloud Foundations** · Amazon Web Services (AWS) · `2024`
+
+<div align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/codeuserbelike/codeuserbelike/output/snake-dark.svg"/>
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/codeuserbelike/codeuserbelike/output/snake-light.svg"/>
+    <img alt="Contribution graph" src="https://raw.githubusercontent.com/codeuserbelike/codeuserbelike/output/snake-dark.svg" width="100%"/>
+  </picture>
+</div>
+
+<img src="./assets/divider.svg" width="100%" alt=""/>
+
+<a id="contact"></a>
+
+## 06 · contact
+
+<div align="center">
+
+Open to **internship opportunities**, **data analytics** projects, and **software engineering** collaborations.
+
+<br/>
+
+<a href="https://www.linkedin.com/in/orlando-mo-chen-94b80a428/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
+<a href="mailto:omochen@unicartagena.edu.co"><img src="https://img.shields.io/badge/Email-0ea5e9?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
+<a href="https://github.com/codeuserbelike"><img src="https://img.shields.io/badge/GitHub-codeuserbelike-10b981?style=for-the-badge&logo=github&logoColor=white&labelColor=0f172a" alt="GitHub"/></a>
+
+<br/><br/>
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0b1120,50:0284c7,100:10b981&height=105&section=footer" width="100%" alt=""/>
+
+</div>
