@@ -90,11 +90,12 @@ I'm a **Systems Engineering** student at the **University of Cartagena** (Colomb
 
 | # | Project | Focus | Core stack |
 |:-:|---|---|---|
-| `01` | [**analisis-riesgo-credito**](https://github.com/codeuserbelike/analisis-riesgo-credito) | Credit delinquency (`PAR30`/`PAR90`), vintage curves, roll-rate transition matrix, analytical SQL & automated Excel report | `Python` `SQL` `pandas` `openpyxl` |
-| `02` | [**monitoreo-canales-bancarios**](https://github.com/codeuserbelike/monitoreo-canales-bancarios) | Star-schema ETL, channel availability & P95 latency KPIs, daily anomaly detection (`3σ`), Excel & Power BI guide | `Python` `PostgreSQL` `Power BI` `SQL` |
-| `03` | [**prediccion-abandono-clientes**](https://github.com/codeuserbelike/prediccion-abandono-clientes) | Customer churn ML pipeline (CRISP-DM), stratified CV, business cost-benefit threshold & FastAPI inference endpoint | `Python` `scikit-learn` `FastAPI` `Jupyter` |
-| `04` | [**api-billetera-digital**](https://github.com/codeuserbelike/api-billetera-digital) | Transactional digital wallet REST API with JWT, roles, atomic transfers (`@Transactional`), Flyway, Docker & CI | `Java 21` `Spring Boot` `PostgreSQL` `Docker` |
-| `05` | [**park-net-backend**](https://github.com/codeuserbelike/park-net-backend) | Modular API for residential parking management & automated lottery with JWT, Repository pattern & threat modeling | `Python` `FastAPI` `MongoDB` `Vue.js` |
+| `01` | [**segmentacion-clientes-rfm**](https://github.com/codeuserbelike/segmentacion-clientes-rfm) | Bank customer segmentation with **RFM**, SQL `NTILE(5)`, **K-Means** (`Silhouette 0.64`), **CLV** & automated Excel report | `Python` `scikit-learn` `SQL` `openpyxl` |
+| `02` | [**analisis-riesgo-credito**](https://github.com/codeuserbelike/analisis-riesgo-credito) | Credit delinquency (`PAR30`/`PAR90`), vintage curves, roll-rate transition matrix, analytical SQL & automated Excel report | `Python` `SQL` `pandas` `openpyxl` |
+| `03` | [**monitoreo-canales-bancarios**](https://github.com/codeuserbelike/monitoreo-canales-bancarios) | Star-schema ETL, channel availability & P95 latency KPIs, daily anomaly detection (`3σ`), **Streamlit dashboard** & Power BI guide | `Python` `PostgreSQL` `Streamlit` `Power BI` |
+| `04` | [**prediccion-abandono-clientes**](https://github.com/codeuserbelike/prediccion-abandono-clientes) | Customer churn ML pipeline (CRISP-DM), stratified CV, business cost-benefit threshold & FastAPI inference endpoint | `Python` `scikit-learn` `FastAPI` `Jupyter` |
+| `05` | [**api-billetera-digital**](https://github.com/codeuserbelike/api-billetera-digital) | Transactional digital wallet REST API with JWT, roles, atomic transfers (`@Transactional`), Flyway, Docker & CI | `Java 21` `Spring Boot` `PostgreSQL` `Docker` |
+| `06` | [**park-net-backend**](https://github.com/codeuserbelike/park-net-backend) | Modular API for residential parking management & automated lottery with JWT, Repository pattern & threat modeling | `Python` `FastAPI` `MongoDB` `Vue.js` |
 
 <img src="./assets/divider.svg" width="100%" alt=""/>
 

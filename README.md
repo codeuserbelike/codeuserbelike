@@ -90,11 +90,12 @@ Soy estudiante de **Ingeniería de Sistemas** en la **Universidad de Cartagena**
 
 | # | Proyecto | Enfoque | Stack principal |
 |:-:|---|---|---|
-| `01` | [**analisis-riesgo-credito**](https://github.com/codeuserbelike/analisis-riesgo-credito) | Análisis de morosidad (`PAR30`/`PAR90`), cosechas (*vintage*), matriz de transición (*roll rates*), SQL y reporte Excel automático | `Python` `SQL` `pandas` `openpyxl` |
-| `02` | [**monitoreo-canales-bancarios**](https://github.com/codeuserbelike/monitoreo-canales-bancarios) | ETL hacia esquema estrella, KPIs de disponibilidad y P95, detección diaria de anomalías (`3σ`), Excel y guía Power BI | `Python` `PostgreSQL` `Power BI` `SQL` |
-| `03` | [**prediccion-abandono-clientes**](https://github.com/codeuserbelike/prediccion-abandono-clientes) | Modelo predictivo de *churn* bajo CRISP-DM con validación cruzada, umbral de negocio y servicio de inferencia | `Python` `scikit-learn` `FastAPI` `Jupyter` |
-| `04` | [**api-billetera-digital**](https://github.com/codeuserbelike/api-billetera-digital) | API REST transaccional con JWT, roles, transferencias atómicas (`@Transactional`), Flyway, Docker y CI | `Java 21` `Spring Boot` `PostgreSQL` `Docker` |
-| `05` | [**park-net-backend**](https://github.com/codeuserbelike/park-net-backend) | API modular para gestión y sorteo de parqueaderos en propiedad horizontal con JWT, patrón Repository y modelado de amenazas | `Python` `FastAPI` `MongoDB` `Vue.js` |
+| `01` | [**segmentacion-clientes-rfm**](https://github.com/codeuserbelike/segmentacion-clientes-rfm) | Segmentación bancaria con **RFM**, `NTILE(5)` en SQL, **K-Means** (`Silhouette 0.64`), cálculo de **CLV** y reporte Excel | `Python` `scikit-learn` `SQL` `openpyxl` |
+| `02` | [**analisis-riesgo-credito**](https://github.com/codeuserbelike/analisis-riesgo-credito) | Análisis de morosidad (`PAR30`/`PAR90`), cosechas (*vintage*), matriz de transición (*roll rates*), SQL y reporte Excel automático | `Python` `SQL` `pandas` `openpyxl` |
+| `03` | [**monitoreo-canales-bancarios**](https://github.com/codeuserbelike/monitoreo-canales-bancarios) | ETL hacia esquema estrella, KPIs de disponibilidad y P95, detección diaria de anomalías (`3σ`), **dashboard Streamlit** y guía Power BI | `Python` `PostgreSQL` `Streamlit` `Power BI` |
+| `04` | [**prediccion-abandono-clientes**](https://github.com/codeuserbelike/prediccion-abandono-clientes) | Modelo predictivo de *churn* bajo CRISP-DM con validación cruzada, umbral de negocio y servicio de inferencia | `Python` `scikit-learn` `FastAPI` `Jupyter` |
+| `05` | [**api-billetera-digital**](https://github.com/codeuserbelike/api-billetera-digital) | API REST transaccional con JWT, roles, transferencias atómicas (`@Transactional`), Flyway, Docker y CI | `Java 21` `Spring Boot` `PostgreSQL` `Docker` |
+| `06` | [**park-net-backend**](https://github.com/codeuserbelike/park-net-backend) | API modular para gestión y sorteo de parqueaderos en propiedad horizontal con JWT, patrón Repository y modelado de amenazas | `Python` `FastAPI` `MongoDB` `Vue.js` |
 
 <img src="./assets/divider.svg" width="100%" alt=""/>
 
