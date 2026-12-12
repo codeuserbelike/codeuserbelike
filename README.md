@@ -94,7 +94,8 @@ Soy estudiante de **Ingeniería de Sistemas** en la **Universidad de Cartagena**
 | # | Proyecto | Enfoque | Stack principal |
 |:-:|---|---|---|
 | `01` | [**deteccion-fraude-transacciones**](https://github.com/codeuserbelike/deteccion-fraude-transacciones) | Detección de fraude bancario con **SQL Window Functions** + **Isolation Forest** (enfoque híbrido `F1 0.87`, `-36% FP`) y reporte Excel | `Python` `SQL` `scikit-learn` `openpyxl` |
-| `02` | [**dashboard-financiero-react**](https://github.com/codeuserbelike/dashboard-financiero-react) | Dashboard web ejecutivo de KPIs bancarios, SLA por canal y alertas de riesgo con filtros en tiempo real y pruebas en Vitest | `React` `TypeScript` `Tailwind` `Recharts` |
+| `02` | [**dashboard-financiero-react**](https://github.com/codeuserbelike/dashboard-financiero-react) ([Demo en vivo](https://codeuserbelike.github.io/dashboard-financiero-react/)) | Dashboard web ejecutivo de KPIs bancarios, SLA por canal y alertas de riesgo con filtros en tiempo real y pruebas en Vitest | `React` `TypeScript` `Tailwind` `Recharts` |
+| `03` | [**conciliacion-bancaria-excel**](https://github.com/codeuserbelike/conciliacion-bancaria-excel) | Motor multipaso de conciliación bancaria (exacta, tránsito, monto, duplicados) y reporte Excel con fórmulas dinámicas (`COUNTIF`/`SUMIF`) | `Python` `openpyxl` `SQLite` `Excel` |
 | `03` | [**segmentacion-clientes-rfm**](https://github.com/codeuserbelike/segmentacion-clientes-rfm) | Segmentación bancaria con **RFM**, `NTILE(5)` en SQL, **K-Means** (`Silhouette 0.64`), cálculo de **CLV** y reporte Excel | `Python` `scikit-learn` `SQL` `openpyxl` |
 | `04` | [**analisis-riesgo-credito**](https://github.com/codeuserbelike/analisis-riesgo-credito) | Análisis de morosidad (`PAR30`/`PAR90`), cosechas (*vintage*), *roll rates*, **dashboard Streamlit** (simulador LGD) y reporte Excel | `Python` `SQL` `Streamlit` `openpyxl` |
 | `05` | [**monitoreo-canales-bancarios**](https://github.com/codeuserbelike/monitoreo-canales-bancarios) | ETL hacia esquema estrella, KPIs de disponibilidad y P95, detección diaria de anomalías (`3σ`), **dashboard Streamlit** y guía Power BI | `Python` `PostgreSQL` `Streamlit` `Power BI` |
@@ -131,6 +132,7 @@ Abierto a oportunidades de **prácticas profesionales**, proyectos de **analíti
 
 <br/>
 
+<a href="https://codeuserbelike.github.io/"><img src="https://img.shields.io/badge/Portafolio_Web-codeuserbelike.github.io-0284c7?style=for-the-badge&logo=githubpages&logoColor=white" alt="Portafolio Web"/></a>
 <a href="https://www.linkedin.com/in/orlando-mo-chen-94b80a428/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
 <a href="mailto:omochen@unicartagena.edu.co"><img src="https://img.shields.io/badge/Email-0ea5e9?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
 <a href="https://github.com/codeuserbelike"><img src="https://img.shields.io/badge/GitHub-codeuserbelike-10b981?style=for-the-badge&logo=github&logoColor=white&labelColor=0f172a" alt="GitHub"/></a>

@@ -94,7 +94,8 @@ I'm a **Systems Engineering** student at the **University of Cartagena** (Colomb
 | # | Project | Focus | Core stack |
 |:-:|---|---|---|
 | `01` | [**deteccion-fraude-transacciones**](https://github.com/codeuserbelike/deteccion-fraude-transacciones) | Bank fraud detection with **SQL Window Functions** + **Isolation Forest** (hybrid `F1 0.87`, `-36% FP`) & automated Excel report | `Python` `SQL` `scikit-learn` `openpyxl` |
-| `02` | [**dashboard-financiero-react**](https://github.com/codeuserbelike/dashboard-financiero-react) | Executive financial KPIs, channel SLA & risk alerts web dashboard with live filters and Vitest suite | `React` `TypeScript` `Tailwind` `Recharts` |
+| `02` | [**dashboard-financiero-react**](https://github.com/codeuserbelike/dashboard-financiero-react) ([Live Demo](https://codeuserbelike.github.io/dashboard-financiero-react/)) | Executive financial KPIs, channel SLA & risk alerts web dashboard with live filters and Vitest suite | `React` `TypeScript` `Tailwind` `Recharts` |
+| `03` | [**conciliacion-bancaria-excel**](https://github.com/codeuserbelike/conciliacion-bancaria-excel) | Multi-pass bank reconciliation engine (exact, timing, amount, duplicates) & dynamic-formula Excel report (`COUNTIF`/`SUMIF`) | `Python` `openpyxl` `SQLite` `Excel` |
 | `03` | [**segmentacion-clientes-rfm**](https://github.com/codeuserbelike/segmentacion-clientes-rfm) | Bank customer segmentation with **RFM**, SQL `NTILE(5)`, **K-Means** (`Silhouette 0.64`), **CLV** & automated Excel report | `Python` `scikit-learn` `SQL` `openpyxl` |
 | `04` | [**analisis-riesgo-credito**](https://github.com/codeuserbelike/analisis-riesgo-credito) | Credit delinquency (`PAR30`/`PAR90`), vintage curves, roll rates, **Streamlit dashboard** (LGD simulator) & Excel report | `Python` `SQL` `Streamlit` `openpyxl` |
 | `05` | [**monitoreo-canales-bancarios**](https://github.com/codeuserbelike/monitoreo-canales-bancarios) | Star-schema ETL, channel availability & P95 latency KPIs, daily anomaly detection (`3σ`), **Streamlit dashboard** & Power BI guide | `Python` `PostgreSQL` `Streamlit` `Power BI` |
@@ -131,6 +132,7 @@ Open to **internship opportunities**, **data analytics** projects, and **softwar
 
 <br/>
 
+<a href="https://codeuserbelike.github.io/"><img src="https://img.shields.io/badge/Portfolio_Site-codeuserbelike.github.io-0284c7?style=for-the-badge&logo=githubpages&logoColor=white" alt="Portfolio Website"/></a>
 <a href="https://www.linkedin.com/in/orlando-mo-chen-94b80a428/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
 <a href="mailto:omochen@unicartagena.edu.co"><img src="https://img.shields.io/badge/Email-0ea5e9?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
 <a href="https://github.com/codeuserbelike"><img src="https://img.shields.io/badge/GitHub-codeuserbelike-10b981?style=for-the-badge&logo=github&logoColor=white&labelColor=0f172a" alt="GitHub"/></a>
