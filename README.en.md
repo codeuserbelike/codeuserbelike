@@ -53,11 +53,13 @@ I'm a **Systems Engineering** student at the **University of Cartagena** (Colomb
 ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
 ![Java](https://img.shields.io/badge/Java_21-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
 ![SQL](https://img.shields.io/badge/SQL-025E8C?style=for-the-badge&logo=postgresql&logoColor=white)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
 
 **Analytics, BI & Machine Learning**
 
 ![Power BI](https://img.shields.io/badge/Power_BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black)
+![Streamlit](https://img.shields.io/badge/Streamlit-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white)
 ![pandas](https://img.shields.io/badge/pandas-150458?style=for-the-badge&logo=pandas&logoColor=white)
 ![NumPy](https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white)
 ![scikit-learn](https://img.shields.io/badge/scikit--learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white)
@@ -68,8 +70,9 @@ I'm a **Systems Engineering** student at the **University of Cartagena** (Colomb
 
 ![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white)
 ![Spring Boot](https://img.shields.io/badge/Spring_Boot-6DB33F?style=for-the-badge&logo=springboot&logoColor=white)
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)
+![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
 ![Vue.js](https://img.shields.io/badge/Vue.js-4FC08D?style=for-the-badge&logo=vuedotjs&logoColor=white)
+![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)
 ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-316192?style=for-the-badge&logo=postgresql&logoColor=white)
 ![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
 ![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white)
@@ -90,12 +93,14 @@ I'm a **Systems Engineering** student at the **University of Cartagena** (Colomb
 
 | # | Project | Focus | Core stack |
 |:-:|---|---|---|
-| `01` | [**segmentacion-clientes-rfm**](https://github.com/codeuserbelike/segmentacion-clientes-rfm) | Bank customer segmentation with **RFM**, SQL `NTILE(5)`, **K-Means** (`Silhouette 0.64`), **CLV** & automated Excel report | `Python` `scikit-learn` `SQL` `openpyxl` |
-| `02` | [**analisis-riesgo-credito**](https://github.com/codeuserbelike/analisis-riesgo-credito) | Credit delinquency (`PAR30`/`PAR90`), vintage curves, roll-rate transition matrix, analytical SQL & automated Excel report | `Python` `SQL` `pandas` `openpyxl` |
-| `03` | [**monitoreo-canales-bancarios**](https://github.com/codeuserbelike/monitoreo-canales-bancarios) | Star-schema ETL, channel availability & P95 latency KPIs, daily anomaly detection (`3σ`), **Streamlit dashboard** & Power BI guide | `Python` `PostgreSQL` `Streamlit` `Power BI` |
-| `04` | [**prediccion-abandono-clientes**](https://github.com/codeuserbelike/prediccion-abandono-clientes) | Customer churn ML pipeline (CRISP-DM), stratified CV, business cost-benefit threshold & FastAPI inference endpoint | `Python` `scikit-learn` `FastAPI` `Jupyter` |
-| `05` | [**api-billetera-digital**](https://github.com/codeuserbelike/api-billetera-digital) | Transactional digital wallet REST API with JWT, roles, atomic transfers (`@Transactional`), Flyway, Docker & CI | `Java 21` `Spring Boot` `PostgreSQL` `Docker` |
-| `06` | [**park-net-backend**](https://github.com/codeuserbelike/park-net-backend) | Modular API for residential parking management & automated lottery with JWT, Repository pattern & threat modeling | `Python` `FastAPI` `MongoDB` `Vue.js` |
+| `01` | [**deteccion-fraude-transacciones**](https://github.com/codeuserbelike/deteccion-fraude-transacciones) | Bank fraud detection with **SQL Window Functions** + **Isolation Forest** (hybrid `F1 0.87`, `-36% FP`) & automated Excel report | `Python` `SQL` `scikit-learn` `openpyxl` |
+| `02` | [**dashboard-financiero-react**](https://github.com/codeuserbelike/dashboard-financiero-react) | Executive financial KPIs, channel SLA & risk alerts web dashboard with live filters and Vitest suite | `React` `TypeScript` `Tailwind` `Recharts` |
+| `03` | [**segmentacion-clientes-rfm**](https://github.com/codeuserbelike/segmentacion-clientes-rfm) | Bank customer segmentation with **RFM**, SQL `NTILE(5)`, **K-Means** (`Silhouette 0.64`), **CLV** & automated Excel report | `Python` `scikit-learn` `SQL` `openpyxl` |
+| `04` | [**analisis-riesgo-credito**](https://github.com/codeuserbelike/analisis-riesgo-credito) | Credit delinquency (`PAR30`/`PAR90`), vintage curves, roll rates, **Streamlit dashboard** (LGD simulator) & Excel report | `Python` `SQL` `Streamlit` `openpyxl` |
+| `05` | [**monitoreo-canales-bancarios**](https://github.com/codeuserbelike/monitoreo-canales-bancarios) | Star-schema ETL, channel availability & P95 latency KPIs, daily anomaly detection (`3σ`), **Streamlit dashboard** & Power BI guide | `Python` `PostgreSQL` `Streamlit` `Power BI` |
+| `06` | [**prediccion-abandono-clientes**](https://github.com/codeuserbelike/prediccion-abandono-clientes) | Customer churn ML pipeline (CRISP-DM), stratified CV, business cost-benefit threshold & FastAPI inference endpoint | `Python` `scikit-learn` `FastAPI` `Jupyter` |
+| `07` | [**api-billetera-digital**](https://github.com/codeuserbelike/api-billetera-digital) | Transactional digital wallet REST API with JWT, roles, atomic transfers (`@Transactional`), Flyway, Docker & CI | `Java 21` `Spring Boot` `PostgreSQL` `Docker` |
+| `08` | [**park-net-backend**](https://github.com/codeuserbelike/park-net-backend) | Modular API for residential parking management & automated lottery with JWT, Repository pattern & threat modeling | `Python` `FastAPI` `MongoDB` `Vue.js` |
 
 <img src="./assets/divider.svg" width="100%" alt=""/>
 
