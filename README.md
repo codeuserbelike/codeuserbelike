@@ -80,6 +80,7 @@ Soy estudiante de **Ingeniería de Sistemas** en la **Universidad de Cartagena**
 **Cloud, DevOps & Herramientas**
 
 ![AWS](https://img.shields.io/badge/AWS-232F3E?style=for-the-badge&logo=amazonwebservices&logoColor=white)
+![Terraform](https://img.shields.io/badge/Terraform-7B42BC?style=for-the-badge&logo=terraform&logoColor=white)
 ![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
 ![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=for-the-badge&logo=githubactions&logoColor=white)
 ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
@@ -93,7 +94,9 @@ Soy estudiante de **Ingeniería de Sistemas** en la **Universidad de Cartagena**
 
 | # | Proyecto | Enfoque | Stack principal |
 |:-:|---|---|---|
-| `01` | [**deteccion-fraude-transacciones**](https://github.com/codeuserbelike/deteccion-fraude-transacciones) | Detección de fraude bancario con **SQL Window Functions** + **Isolation Forest** (enfoque híbrido `F1 0.87`, `-36% FP`) y reporte Excel | `Python` `SQL` `scikit-learn` `openpyxl` |
+| `01` | [**pipeline-datos-aws-serverless**](https://github.com/codeuserbelike/pipeline-datos-aws-serverless) | ETL serverless en AWS (**S3 → Lambda → Curated/Quarantine + DynamoDB**) con **Terraform IaC** y pruebas locales con `moto` | `AWS` `Python` `Terraform` `boto3` |
+| `02` | [**calidad-datos-bancarios-sql**](https://github.com/codeuserbelike/calidad-datos-bancarios-sql) | Framework de **Calidad de Datos** (5 dimensiones, 12 reglas SQL, *Health Score* ponderado, reporte HTML y gate CI) | `Python` `SQL` `DataOps` `SQLite` |
+| `03` | [**deteccion-fraude-transacciones**](https://github.com/codeuserbelike/deteccion-fraude-transacciones) | Detección de fraude bancario con **SQL Window Functions** + **Isolation Forest** (`F1 0.87`, `-36% FP`) y **simulador Streamlit** | `Python` `SQL` `scikit-learn` `Streamlit` |
 | `02` | [**dashboard-financiero-react**](https://github.com/codeuserbelike/dashboard-financiero-react) ([Demo en vivo](https://codeuserbelike.github.io/dashboard-financiero-react/)) | Dashboard web ejecutivo de KPIs bancarios, SLA por canal y alertas de riesgo con filtros en tiempo real y pruebas en Vitest | `React` `TypeScript` `Tailwind` `Recharts` |
 | `03` | [**conciliacion-bancaria-excel**](https://github.com/codeuserbelike/conciliacion-bancaria-excel) | Motor multipaso de conciliación bancaria (exacta, tránsito, monto, duplicados) y reporte Excel con fórmulas dinámicas (`COUNTIF`/`SUMIF`) | `Python` `openpyxl` `SQLite` `Excel` |
 | `03` | [**segmentacion-clientes-rfm**](https://github.com/codeuserbelike/segmentacion-clientes-rfm) | Segmentación bancaria con **RFM**, `NTILE(5)` en SQL, **K-Means** (`Silhouette 0.64`), cálculo de **CLV** y reporte Excel | `Python` `scikit-learn` `SQL` `openpyxl` |

@@ -80,6 +80,7 @@ I'm a **Systems Engineering** student at the **University of Cartagena** (Colomb
 **Cloud, DevOps & Tools**
 
 ![AWS](https://img.shields.io/badge/AWS-232F3E?style=for-the-badge&logo=amazonwebservices&logoColor=white)
+![Terraform](https://img.shields.io/badge/Terraform-7B42BC?style=for-the-badge&logo=terraform&logoColor=white)
 ![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
 ![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=for-the-badge&logo=githubactions&logoColor=white)
 ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
@@ -93,7 +94,9 @@ I'm a **Systems Engineering** student at the **University of Cartagena** (Colomb
 
 | # | Project | Focus | Core stack |
 |:-:|---|---|---|
-| `01` | [**deteccion-fraude-transacciones**](https://github.com/codeuserbelike/deteccion-fraude-transacciones) | Bank fraud detection with **SQL Window Functions** + **Isolation Forest** (hybrid `F1 0.87`, `-36% FP`) & automated Excel report | `Python` `SQL` `scikit-learn` `openpyxl` |
+| `01` | [**pipeline-datos-aws-serverless**](https://github.com/codeuserbelike/pipeline-datos-aws-serverless) | Event-driven AWS serverless ETL (**S3 → Lambda → Curated/Quarantine + DynamoDB**) with **Terraform IaC** & `moto` tests | `AWS` `Python` `Terraform` `boto3` |
+| `02` | [**calidad-datos-bancarios-sql**](https://github.com/codeuserbelike/calidad-datos-bancarios-sql) | Banking **Data Quality** framework (5 dimensions, 12 SQL rules, weighted Health Score, HTML report & CI gate) | `Python` `SQL` `DataOps` `SQLite` |
+| `03` | [**deteccion-fraude-transacciones**](https://github.com/codeuserbelike/deteccion-fraude-transacciones) | Bank fraud detection with **SQL Window Functions** + **Isolation Forest** (`F1 0.87`, `-36% FP`) & **Streamlit simulator** | `Python` `SQL` `scikit-learn` `Streamlit` |
 | `02` | [**dashboard-financiero-react**](https://github.com/codeuserbelike/dashboard-financiero-react) ([Live Demo](https://codeuserbelike.github.io/dashboard-financiero-react/)) | Executive financial KPIs, channel SLA & risk alerts web dashboard with live filters and Vitest suite | `React` `TypeScript` `Tailwind` `Recharts` |
 | `03` | [**conciliacion-bancaria-excel**](https://github.com/codeuserbelike/conciliacion-bancaria-excel) | Multi-pass bank reconciliation engine (exact, timing, amount, duplicates) & dynamic-formula Excel report (`COUNTIF`/`SUMIF`) | `Python` `openpyxl` `SQLite` `Excel` |
 | `03` | [**segmentacion-clientes-rfm**](https://github.com/codeuserbelike/segmentacion-clientes-rfm) | Bank customer segmentation with **RFM**, SQL `NTILE(5)`, **K-Means** (`Silhouette 0.64`), **CLV** & automated Excel report | `Python` `scikit-learn` `SQL` `openpyxl` |
