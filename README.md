@@ -92,19 +92,41 @@ Soy estudiante de **Ingeniería de Sistemas** en la **Universidad de Cartagena**
 
 ## 04 · proyectos destacados
 
+### Analítica de Datos, Machine Learning y Series de Tiempo
+
+| # | Proyecto | Enfoque | Stack principal |
+|:-:|---|---|---|
+| `01` | [**pronostico-demanda-cajeros-ml**](https://github.com/codeuserbelike/pronostico-demanda-cajeros-ml) | Pronóstico de demanda de efectivo ATM (series de tiempo, estacionalidad quincenal, `WAPE 5.76%`, `-77.7%` costos) y plan Excel | `Python` `scikit-learn` `Time Series` `openpyxl` |
+| `02` | [**deteccion-fraude-transacciones**](https://github.com/codeuserbelike/deteccion-fraude-transacciones) | Detección de fraude con **SQL Window Functions** + **Isolation Forest** (`F1 0.87`, `-36% FP`) y **simulador Streamlit** | `Python` `SQL` `scikit-learn` `Streamlit` |
+| `03` | [**analisis-riesgo-credito**](https://github.com/codeuserbelike/analisis-riesgo-credito) | Análisis de morosidad (`PAR30`/`PAR90`), cosechas (*vintage*), *roll rates*, **dashboard Streamlit** (simulador LGD) y reporte Excel | `Python` `SQL` `Streamlit` `openpyxl` |
+| `04` | [**segmentacion-clientes-rfm**](https://github.com/codeuserbelike/segmentacion-clientes-rfm) | Segmentación bancaria con **RFM**, `NTILE(5)` en SQL, **K-Means** (`Silhouette 0.64`), **CLV**, **dashboard Streamlit** y Excel | `Python` `scikit-learn` `SQL` `Streamlit` |
+| `05` | [**monitoreo-canales-bancarios**](https://github.com/codeuserbelike/monitoreo-canales-bancarios) | ETL hacia esquema estrella, KPIs de disponibilidad y P95, anomalías (`3σ`), **dashboard Streamlit** y guía Power BI | `Python` `PostgreSQL` `Streamlit` `Power BI` |
+| `06` | [**prediccion-abandono-clientes**](https://github.com/codeuserbelike/prediccion-abandono-clientes) | Modelo predictivo de *churn* bajo CRISP-DM con validación cruzada, umbral de negocio y API de inferencia | `Python` `scikit-learn` `FastAPI` `Jupyter` |
+| `07` | [**calidad-datos-bancarios-sql**](https://github.com/codeuserbelike/calidad-datos-bancarios-sql) | Framework de **Calidad de Datos** (5 dimensiones, 12 reglas SQL, *Health Score* ponderado, reporte HTML y gate CI) | `Python` `SQL` `DataOps` `SQLite` |
+| `08` | [**conciliacion-bancaria-excel**](https://github.com/codeuserbelike/conciliacion-bancaria-excel) | Motor multipaso de conciliación bancaria y reporte Excel con fórmulas dinámicas (`COUNTIF`/`SUMIF`) | `Python` `openpyxl` `SQLite` `Excel` |
+
+### Ciberseguridad & Blue Team (SOC / AppSec)
+
+| # | Proyecto | Enfoque | Stack principal |
+|:-:|---|---|---|
+| `01` | [**analizador-logs-seguridad**](https://github.com/codeuserbelike/analizador-logs-seguridad) | Analizador SIEM/SOC en Python y SQL: detecta fuerza bruta (`T1110`), SQLi/XSS (`T1190`), escaneo (`T1595`) y exfiltración (`T1530`) bajo **MITRE ATT&CK** con reporte HTML | `Python` `SQL` `MITRE ATT&CK` `SOC` |
+| `02` | [**park-net-backend**](https://github.com/codeuserbelike/park-net-backend) | Modelado de amenazas con **OWASP Threat Dragon**, autenticación JWT, control de acceso por roles y hashing con bcrypt | `OWASP` `JWT` `bcrypt` `FastAPI` |
+
+### Backend & Cloud (AWS / Java / Python)
+
 | # | Proyecto | Enfoque | Stack principal |
 |:-:|---|---|---|
 | `01` | [**pipeline-datos-aws-serverless**](https://github.com/codeuserbelike/pipeline-datos-aws-serverless) | ETL serverless en AWS (**S3 → Lambda → Curated/Quarantine + DynamoDB**) con **Terraform IaC** y pruebas locales con `moto` | `AWS` `Python` `Terraform` `boto3` |
-| `02` | [**calidad-datos-bancarios-sql**](https://github.com/codeuserbelike/calidad-datos-bancarios-sql) | Framework de **Calidad de Datos** (5 dimensiones, 12 reglas SQL, *Health Score* ponderado, reporte HTML y gate CI) | `Python` `SQL` `DataOps` `SQLite` |
-| `03` | [**deteccion-fraude-transacciones**](https://github.com/codeuserbelike/deteccion-fraude-transacciones) | Detección de fraude bancario con **SQL Window Functions** + **Isolation Forest** (`F1 0.87`, `-36% FP`) y **simulador Streamlit** | `Python` `SQL` `scikit-learn` `Streamlit` |
-| `02` | [**dashboard-financiero-react**](https://github.com/codeuserbelike/dashboard-financiero-react) ([Demo en vivo](https://codeuserbelike.github.io/dashboard-financiero-react/)) | Dashboard web ejecutivo de KPIs bancarios, SLA por canal y alertas de riesgo con filtros en tiempo real y pruebas en Vitest | `React` `TypeScript` `Tailwind` `Recharts` |
-| `03` | [**conciliacion-bancaria-excel**](https://github.com/codeuserbelike/conciliacion-bancaria-excel) | Motor multipaso de conciliación bancaria (exacta, tránsito, monto, duplicados) y reporte Excel con fórmulas dinámicas (`COUNTIF`/`SUMIF`) | `Python` `openpyxl` `SQLite` `Excel` |
-| `03` | [**segmentacion-clientes-rfm**](https://github.com/codeuserbelike/segmentacion-clientes-rfm) | Segmentación bancaria con **RFM**, `NTILE(5)` en SQL, **K-Means** (`Silhouette 0.64`), cálculo de **CLV** y reporte Excel | `Python` `scikit-learn` `SQL` `openpyxl` |
-| `04` | [**analisis-riesgo-credito**](https://github.com/codeuserbelike/analisis-riesgo-credito) | Análisis de morosidad (`PAR30`/`PAR90`), cosechas (*vintage*), *roll rates*, **dashboard Streamlit** (simulador LGD) y reporte Excel | `Python` `SQL` `Streamlit` `openpyxl` |
-| `05` | [**monitoreo-canales-bancarios**](https://github.com/codeuserbelike/monitoreo-canales-bancarios) | ETL hacia esquema estrella, KPIs de disponibilidad y P95, detección diaria de anomalías (`3σ`), **dashboard Streamlit** y guía Power BI | `Python` `PostgreSQL` `Streamlit` `Power BI` |
-| `06` | [**prediccion-abandono-clientes**](https://github.com/codeuserbelike/prediccion-abandono-clientes) | Modelo predictivo de *churn* bajo CRISP-DM con validación cruzada, umbral de negocio y servicio de inferencia | `Python` `scikit-learn` `FastAPI` `Jupyter` |
-| `07` | [**api-billetera-digital**](https://github.com/codeuserbelike/api-billetera-digital) | API REST transaccional con JWT, roles, transferencias atómicas (`@Transactional`), Flyway, Docker y CI | `Java 21` `Spring Boot` `PostgreSQL` `Docker` |
-| `08` | [**park-net-backend**](https://github.com/codeuserbelike/park-net-backend) | API modular para gestión y sorteo de parqueaderos en propiedad horizontal con JWT, patrón Repository y modelado de amenazas | `Python` `FastAPI` `MongoDB` `Vue.js` |
+| `02` | [**api-billetera-digital**](https://github.com/codeuserbelike/api-billetera-digital) | API REST transaccional con JWT, roles, transferencias atómicas (`@Transactional`), Flyway, Docker y CI | `Java 21` `Spring Boot` `PostgreSQL` `Docker` |
+| `03` | [**Bot-Telegram**](https://github.com/codeuserbelike/Bot-Telegram) | Chatbot evaluador de proyectos (PDF/DOCX) integrando **Google Gemini API** y registro automático en Google Sheets vía OAuth 2.0 | `Node.js` `Express` `Gemini API` `OAuth 2.0` |
+
+### Frontend Web & Demos en Vivo
+
+| # | Proyecto | Enfoque | Stack principal |
+|:-:|---|---|---|
+| `01` | [**dashboard-financiero-react**](https://github.com/codeuserbelike/dashboard-financiero-react) · [**Demo en vivo**](https://codeuserbelike.github.io/dashboard-financiero-react/) | Dashboard ejecutivo de KPIs bancarios, SLA por canal y alertas de riesgo con filtros en vivo y pruebas Vitest | `React` `TypeScript` `Tailwind` `Recharts` |
+| `02` | [**simulador-credito-react**](https://github.com/codeuserbelike/simulador-credito-react) · [**Demo en vivo**](https://codeuserbelike.github.io/simulador-credito-react/) | Simulador interactivo de crédito (tasa EA→MV, amortización francesa, abonos extra, DTI/PD/EL) con exportación a CSV | `React` `TypeScript` `Recharts` `Vitest` |
+| `03` | [**park-net-frontend**](https://github.com/codeuserbelike/park-net-frontend) | Aplicación web en Vue 3 + Pinia para gestión de parqueaderos y sorteos en conjuntos residenciales | `Vue 3` `Vite` `Pinia` `Tailwind` |
 
 <img src="./assets/divider.svg" width="100%" alt=""/>
 
