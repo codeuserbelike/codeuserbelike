@@ -96,21 +96,25 @@ I'm a **Systems Engineering** student at the **University of Cartagena** (Colomb
 
 | # | Project | Focus | Core stack |
 |:-:|---|---|---|
-| `01` | [**pronostico-demanda-cajeros-ml**](https://github.com/codeuserbelike/pronostico-demanda-cajeros-ml) | ATM cash demand forecasting (time series, payroll seasonality, `WAPE 5.76%`, `-77.7%` costs) & Excel plan | `Python` `scikit-learn` `Time Series` `openpyxl` |
-| `02` | [**deteccion-fraude-transacciones**](https://github.com/codeuserbelike/deteccion-fraude-transacciones) | Bank fraud detection with **SQL Window Functions** + **Isolation Forest** (`F1 0.87`, `-36% FP`) & **Streamlit simulator** | `Python` `SQL` `scikit-learn` `Streamlit` |
-| `03` | [**analisis-riesgo-credito**](https://github.com/codeuserbelike/analisis-riesgo-credito) | Credit delinquency (`PAR30`/`PAR90`), vintage curves, roll rates, **Streamlit dashboard** (LGD simulator) & Excel report | `Python` `SQL` `Streamlit` `openpyxl` |
-| `04` | [**segmentacion-clientes-rfm**](https://github.com/codeuserbelike/segmentacion-clientes-rfm) | Bank customer segmentation with **RFM**, SQL `NTILE(5)`, **K-Means** (`Silhouette 0.64`), **CLV**, **Streamlit** & Excel | `Python` `scikit-learn` `SQL` `Streamlit` |
-| `05` | [**monitoreo-canales-bancarios**](https://github.com/codeuserbelike/monitoreo-canales-bancarios) | Star-schema ETL, channel availability & P95 latency KPIs, daily anomalies (`3σ`), **Streamlit** & Power BI guide | `Python` `PostgreSQL` `Streamlit` `Power BI` |
-| `06` | [**prediccion-abandono-clientes**](https://github.com/codeuserbelike/prediccion-abandono-clientes) | Customer churn ML pipeline (CRISP-DM), stratified CV, business cost-benefit threshold & FastAPI inference endpoint | `Python` `scikit-learn` `FastAPI` `Jupyter` |
-| `07` | [**calidad-datos-bancarios-sql**](https://github.com/codeuserbelike/calidad-datos-bancarios-sql) | Banking **Data Quality** framework (5 dimensions, 12 SQL rules, weighted Health Score, HTML report & CI gate) | `Python` `SQL` `DataOps` `SQLite` |
-| `08` | [**conciliacion-bancaria-excel**](https://github.com/codeuserbelike/conciliacion-bancaria-excel) | Multi-pass bank reconciliation engine & dynamic-formula Excel report (`COUNTIF`/`SUMIF`) | `Python` `openpyxl` `SQLite` `Excel` |
+| `01` | [**ab-testing-campanas-bancarias**](https://github.com/codeuserbelike/ab-testing-campanas-bancarias) | Statistical A/B experimentation (SRM, Z-test `+1.26 pp`, Mann-Whitney U, guardrails, Bonferroni, `160%` ROI) & Excel | `Python` `SciPy` `Statistics` `openpyxl` |
+| `02` | [**pronostico-demanda-cajeros-ml**](https://github.com/codeuserbelike/pronostico-demanda-cajeros-ml) | ATM cash demand forecasting (time series, payroll seasonality, `WAPE 5.76%`, `-77.7%` costs) & Excel plan | `Python` `scikit-learn` `Time Series` `openpyxl` |
+| `03` | [**deteccion-fraude-transacciones**](https://github.com/codeuserbelike/deteccion-fraude-transacciones) | Bank fraud detection with **SQL Window Functions** + **Isolation Forest** (`F1 0.87`, `-36% FP`) & **Streamlit simulator** | `Python` `SQL` `scikit-learn` `Streamlit` |
+| `04` | [**analisis-riesgo-credito**](https://github.com/codeuserbelike/analisis-riesgo-credito) | Credit delinquency (`PAR30`/`PAR90`), vintage curves, roll rates, **Streamlit dashboard** (LGD simulator) & Excel report | `Python` `SQL` `Streamlit` `openpyxl` |
+| `05` | [**segmentacion-clientes-rfm**](https://github.com/codeuserbelike/segmentacion-clientes-rfm) | Bank customer segmentation with **RFM**, SQL `NTILE(5)`, **K-Means** (`Silhouette 0.64`), **CLV**, **Streamlit** & Excel | `Python` `scikit-learn` `SQL` `Streamlit` |
+| `06` | [**monitoreo-canales-bancarios**](https://github.com/codeuserbelike/monitoreo-canales-bancarios) | Star-schema ETL, channel availability & P95 latency KPIs, daily anomalies (`3σ`), **Streamlit** & Power BI guide | `Python` `PostgreSQL` `Streamlit` `Power BI` |
+| `07` | [**prediccion-abandono-clientes**](https://github.com/codeuserbelike/prediccion-abandono-clientes) | Customer churn ML pipeline (CRISP-DM), stratified CV, business cost-benefit threshold & FastAPI inference endpoint | `Python` `scikit-learn` `FastAPI` `Jupyter` |
+| `08` | [**calidad-datos-bancarios-sql**](https://github.com/codeuserbelike/calidad-datos-bancarios-sql) | Banking **Data Quality** framework (5 dimensions, 12 SQL rules, weighted Health Score, HTML report & CI gate) | `Python` `SQL` `DataOps` `SQLite` |
+| `09` | [**conciliacion-bancaria-excel**](https://github.com/codeuserbelike/conciliacion-bancaria-excel) | Multi-pass bank reconciliation engine & dynamic-formula Excel report (`COUNTIF`/`SUMIF`) | `Python` `openpyxl` `SQLite` `Excel` |
 
 ### Cybersecurity & Blue Team (SOC / AppSec)
 
 | # | Project | Focus | Core stack |
 |:-:|---|---|---|
-| `01` | [**analizador-logs-seguridad**](https://github.com/codeuserbelike/analizador-logs-seguridad) | Python & SQL SIEM/SOC log analyzer: detects brute force (`T1110`), SQLi/XSS (`T1190`), scanning (`T1595`) & exfiltration (`T1530`) mapped to **MITRE ATT&CK** with HTML report | `Python` `SQL` `MITRE ATT&CK` `SOC` |
-| `02` | [**park-net-backend**](https://github.com/codeuserbelike/park-net-backend) | Threat modeling with **OWASP Threat Dragon**, JWT authentication, role-based access control & bcrypt hashing | `OWASP` `JWT` `bcrypt` `FastAPI` |
+| `01` | [**consola-ciberseguridad-react**](https://github.com/codeuserbelike/consola-ciberseguridad-react) · [**Live Demo**](https://codeuserbelike.github.io/consola-ciberseguridad-react/) | 100% browser-local AppSec console: password entropy analyzer + CSPRNG, JWT inspector, OWASP headers auditor & CSP builder | `React` `TypeScript` `OWASP` `Vitest` |
+| `02` | [**auditor-seguridad-owasp**](https://github.com/codeuserbelike/auditor-seguridad-owasp) | OWASP Top 10 AppSec auditor (HTTP headers, JWT `alg:none`/weak secrets/PII & static secret scanner with Shannon entropy) + HTML + CI gate | `Python` `OWASP` `AppSec` `JWT` |
+| `03` | [**escaner-red-auditoria-tls**](https://github.com/codeuserbelike/escaner-red-auditoria-tls) | Concurrent loopback-only (`127.0.0.1`) port scanner & TLS/X.509 posture auditor (protocols, ciphers, expirations) + HTML report | `Python` `Sockets` `TLS/X.509` `Blue Team` |
+| `04` | [**analizador-logs-seguridad**](https://github.com/codeuserbelike/analizador-logs-seguridad) | Python & SQL SIEM/SOC log analyzer: detects brute force (`T1110`), SQLi/XSS (`T1190`), scanning (`T1595`) & exfiltration (`T1530`) mapped to **MITRE ATT&CK** | `Python` `SQL` `MITRE ATT&CK` `SOC` |
+| `05` | [**park-net-backend**](https://github.com/codeuserbelike/park-net-backend) | Threat modeling with **OWASP Threat Dragon**, JWT authentication, role-based access control & bcrypt hashing | `OWASP` `JWT` `bcrypt` `FastAPI` |
 
 ### Backend & Cloud (AWS / Java / Python)
 
