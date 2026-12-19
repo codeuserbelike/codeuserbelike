@@ -82,6 +82,7 @@ I'm a **Systems Engineering** student at the **University of Cartagena** (Colomb
 ![AWS](https://img.shields.io/badge/AWS-232F3E?style=for-the-badge&logo=amazonwebservices&logoColor=white)
 ![Terraform](https://img.shields.io/badge/Terraform-7B42BC?style=for-the-badge&logo=terraform&logoColor=white)
 ![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
+![Kubernetes](https://img.shields.io/badge/Kubernetes-326CE5?style=for-the-badge&logo=kubernetes&logoColor=white)
 ![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=for-the-badge&logo=githubactions&logoColor=white)
 ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
 ![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
@@ -112,14 +113,16 @@ I'm a **Systems Engineering** student at the **University of Cartagena** (Colomb
 | # | Project | Focus | Core stack |
 |:-:|---|---|---|
 | `01` | [**consola-ciberseguridad-react**](https://github.com/codeuserbelike/consola-ciberseguridad-react) · [**Live Demo**](https://codeuserbelike.github.io/consola-ciberseguridad-react/) | 100% browser-local AppSec console: password entropy analyzer + CSPRNG, JWT inspector, OWASP headers auditor & CSP builder | `React` `TypeScript` `OWASP` `Vitest` |
-| `02` | [**escaner-dependencias-sbom**](https://github.com/codeuserbelike/escaner-dependencias-sbom) | **CycloneDX 1.5 SBOM** generator & **CVE/CVSS v3.1** dependency auditor across PyPI, npm & Maven (Log4Shell, Spring4Shell) + HTML + CI gate | `Python` `CycloneDX` `SBOM` `DevSecOps` |
-| `03` | [**gestor-cifrado-archivos-aes**](https://github.com/codeuserbelike/gestor-cifrado-archivos-aes) | Authenticated **AES-256-GCM** + **Scrypt KDF** file encryption CLI, `.aenc` AAD tamper-proof container & **HMAC-SHA256** manifests | `Python` `AES-256-GCM` `Scrypt` `Crypto` |
-| `04` | [**auditor-seguridad-aws-iam**](https://github.com/codeuserbelike/auditor-seguridad-aws-iam) | CSPM/IaC auditor for **AWS IAM** policies & **Terraform** (S3, SG, RDS, CloudTrail) mapped to **CIS AWS v3.0** + HTML + Bandit SAST | `AWS` `Terraform` `CIS` `DevSecOps` |
-| `05` | [**detector-phishing-urls-ml**](https://github.com/codeuserbelike/detector-phishing-urls-ml) | Banking phishing URL detector with 16 lexical features, Levenshtein (typosquatting) & `HistGradientBoosting` (`ROC-AUC 0.98`, CLI) | `Python` `scikit-learn` `AppSec` `ML` |
-| `06` | [**auditor-seguridad-owasp**](https://github.com/codeuserbelike/auditor-seguridad-owasp) | OWASP Top 10 AppSec auditor (HTTP headers, JWT `alg:none`/weak secrets/PII & static secret scanner with Shannon entropy) + HTML + Bandit | `Python` `OWASP` `AppSec` `JWT` |
-| `07` | [**escaner-red-auditoria-tls**](https://github.com/codeuserbelike/escaner-red-auditoria-tls) | Concurrent loopback-only (`127.0.0.1`) port scanner & TLS/X.509 posture auditor (protocols, ciphers, expirations) + HTML report | `Python` `Sockets` `TLS/X.509` `Blue Team` |
-| `08` | [**analizador-logs-seguridad**](https://github.com/codeuserbelike/analizador-logs-seguridad) | Python & SQL SIEM/SOC log analyzer: detects brute force (`T1110`), SQLi/XSS (`T1190`), scanning (`T1595`) & exfiltration (`T1530`) mapped to **MITRE ATT&CK** | `Python` `SQL` `MITRE ATT&CK` `SOC` |
-| `09` | [**park-net-backend**](https://github.com/codeuserbelike/park-net-backend) | Threat modeling with **OWASP Threat Dragon**, JWT authentication, role-based access control & bcrypt hashing | `OWASP` `JWT` `bcrypt` `FastAPI` |
+| `02` | [**auditor-seguridad-docker-k8s**](https://github.com/codeuserbelike/auditor-seguridad-docker-k8s) | **CIS Docker v1.6 & Kubernetes v1.8** static auditor (15 controls: root, `privileged`, `hostNetwork`, `:latest`, limits, secrets) + HTML + CI gate | `Docker` `Kubernetes` `CIS` `DevSecOps` |
+| `03` | [**motor-reglas-siem-yaml**](https://github.com/codeuserbelike/motor-reglas-siem-yaml) | **Detection-as-Code** Sigma-style YAML SIEM engine (CloudTrail, Password Spraying, MFA Fatigue, DNS Tunneling) mapped to **MITRE ATT&CK** | `Python` `YAML` `Sigma` `MITRE ATT&CK` |
+| `04` | [**escaner-dependencias-sbom**](https://github.com/codeuserbelike/escaner-dependencias-sbom) | **CycloneDX 1.5 SBOM** generator & **CVE/CVSS v3.1** dependency auditor across PyPI, npm & Maven (Log4Shell, Spring4Shell) + HTML + CI gate | `Python` `CycloneDX` `SBOM` `DevSecOps` |
+| `05` | [**gestor-cifrado-archivos-aes**](https://github.com/codeuserbelike/gestor-cifrado-archivos-aes) | Authenticated **AES-256-GCM** + **Scrypt KDF** file encryption CLI, `.aenc` AAD tamper-proof container & **HMAC-SHA256** manifests | `Python` `AES-256-GCM` `Scrypt` `Crypto` |
+| `06` | [**auditor-seguridad-aws-iam**](https://github.com/codeuserbelike/auditor-seguridad-aws-iam) | CSPM/IaC auditor for **AWS IAM** policies & **Terraform** (S3, SG, RDS, CloudTrail) mapped to **CIS AWS v3.0** + HTML + Bandit SAST | `AWS` `Terraform` `CIS` `DevSecOps` |
+| `07` | [**detector-phishing-urls-ml**](https://github.com/codeuserbelike/detector-phishing-urls-ml) | Banking phishing URL detector with 16 lexical features, Levenshtein (typosquatting) & `HistGradientBoosting` (`ROC-AUC 0.98`, CLI) | `Python` `scikit-learn` `AppSec` `ML` |
+| `08` | [**auditor-seguridad-owasp**](https://github.com/codeuserbelike/auditor-seguridad-owasp) | OWASP Top 10 AppSec auditor (HTTP headers, JWT `alg:none`/weak secrets/PII & static secret scanner with Shannon entropy) + HTML + Bandit | `Python` `OWASP` `AppSec` `JWT` |
+| `09` | [**escaner-red-auditoria-tls**](https://github.com/codeuserbelike/escaner-red-auditoria-tls) | Concurrent loopback-only (`127.0.0.1`) port scanner & TLS/X.509 posture auditor (protocols, ciphers, expirations) + HTML report | `Python` `Sockets` `TLS/X.509` `Blue Team` |
+| `10` | [**analizador-logs-seguridad**](https://github.com/codeuserbelike/analizador-logs-seguridad) | Python & SQL SIEM/SOC log analyzer: detects brute force (`T1110`), SQLi/XSS (`T1190`), scanning (`T1595`) & exfiltration (`T1530`) mapped to **MITRE ATT&CK** | `Python` `SQL` `MITRE ATT&CK` `SOC` |
+| `11` | [**park-net-backend**](https://github.com/codeuserbelike/park-net-backend) | Threat modeling with **OWASP Threat Dragon**, JWT authentication, role-based access control & bcrypt hashing | `OWASP` `JWT` `bcrypt` `FastAPI` |
 
 ### Backend & Cloud (AWS / Java / Python)
 
