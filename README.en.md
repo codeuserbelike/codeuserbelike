@@ -165,12 +165,12 @@ I'm a **Systems Engineering** student at the **University of Cartagena** (Colomb
 <!--recent:start-->
 | Repository | Latest activity | Updated |
 |---|---|:-:|
+| [**detector-beaconing-red-python**](https://github.com/codeuserbelike/detector-beaconing-red-python)<br/><sub>`Python`</sub> | Detector estadístico de C2 Beaconing (MITRE T1071.001, jitter/CV/IQR) y dom… | `2026-12-23` |
+| [**auditor-privacidad-pii-dlpscan**](https://github.com/codeuserbelike/auditor-privacidad-pii-dlpscan)<br/><sub>`Python`</sub> | Escáner DLP y anonimizador de PII colombiano (Ley 1581 y PCI-DSS v4.0): val… | `2026-12-23` |
+| [**codeuserbelike.github.io**](https://github.com/codeuserbelike/codeuserbelike.github.io)<br/><sub>`JavaScript`</sub> | `push` · Portafolio web personal de Orlando Mo Chen — Analítica de Datos, Backend y… | `2026-12-23` |
 | [**ab-testing-campanas-bancarias**](https://github.com/codeuserbelike/ab-testing-campanas-bancarias)<br/><sub>`Python`</sub> | `v1.0.0` · Framework Estadístico de A/B Testing Bancario | `2026-12-23` |
 | [**data-warehouse-bancario-sql**](https://github.com/codeuserbelike/data-warehouse-bancario-sql)<br/><sub>`Python`</sub> | `v1.0.0` · Data Warehouse Bancario Kimball con SCD Tipo 2 | `2026-12-23` |
 | [**gestor-cifrado-archivos-aes**](https://github.com/codeuserbelike/gestor-cifrado-archivos-aes)<br/><sub>`Python`</sub> | `v1.0.0` · Gestor de Cifrado Autenticado AES-256-GCM | `2026-12-23` |
-| [**escaner-dependencias-sbom**](https://github.com/codeuserbelike/escaner-dependencias-sbom)<br/><sub>`Python`</sub> | `v1.0.0` · Generador SBOM CycloneDX 1.5 & Auditor de CVEs | `2026-12-23` |
-| [**motor-reglas-siem-yaml**](https://github.com/codeuserbelike/motor-reglas-siem-yaml)<br/><sub>`Python`</sub> | `v1.0.0` · Motor SIEM Detection-as-Code en YAML (Sigma) | `2026-12-23` |
-| [**auditor-seguridad-docker-k8s**](https://github.com/codeuserbelike/auditor-seguridad-docker-k8s)<br/><sub>`Python`</sub> | `v1.0.0` · Auditor CIS Docker v1.6 & Kubernetes v1.8 | `2026-12-23` |
 
 <sub>Automatically synced via GitHub Actions · 2026-12-23</sub>
 <!--recent:end-->
