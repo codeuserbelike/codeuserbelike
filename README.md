@@ -166,7 +166,7 @@ Soy estudiante de **Ingeniería de Sistemas** en la **Universidad de Cartagena**
 | Repositorio | Última actividad | Actualizado |
 |---|---|:-:|
 | [**detector-beaconing-red-python**](https://github.com/codeuserbelike/detector-beaconing-red-python)<br/><sub>`Python`</sub> | Detector estadístico de C2 Beaconing (MITRE T1071.001, jitter/CV/IQR) y dom… | `2026-12-23` |
-| [**auditor-privacidad-pii-dlpscan**](https://github.com/codeuserbelike/auditor-privacidad-pii-dlpscan)<br/><sub>`Python`</sub> | Escáner DLP y anonimizador de PII colombiano (Ley 1581 y PCI-DSS v4.0): val… | `2026-12-23` |
+| [**auditor-privacidad-pii-dlpscan**](https://github.com/codeuserbelike/auditor-privacidad-pii-dlpscan)<br/><sub>`Python`</sub> | `create` · branch `main` | `2026-12-23` |
 | [**codeuserbelike.github.io**](https://github.com/codeuserbelike/codeuserbelike.github.io)<br/><sub>`JavaScript`</sub> | `push` · Portafolio web personal de Orlando Mo Chen — Analítica de Datos, Backend y… | `2026-12-23` |
 | [**ab-testing-campanas-bancarias**](https://github.com/codeuserbelike/ab-testing-campanas-bancarias)<br/><sub>`Python`</sub> | `v1.0.0` · Framework Estadístico de A/B Testing Bancario | `2026-12-23` |
 | [**data-warehouse-bancario-sql**](https://github.com/codeuserbelike/data-warehouse-bancario-sql)<br/><sub>`Python`</sub> | `v1.0.0` · Data Warehouse Bancario Kimball con SCD Tipo 2 | `2026-12-23` |

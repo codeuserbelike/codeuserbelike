@@ -51,7 +51,7 @@
     <rect x="0" y="10" width="3.5" height="28" rx="1.75" fill="#14b8a6"/>
     <text x="14" y="18" font-family="Segoe UI, Ubuntu, Helvetica, Arial, sans-serif" font-size="10.5" fill="#94a3b8">Top Language</text>
     <text x="14" y="39" font-family="Segoe UI, Ubuntu, Helvetica, Arial, sans-serif" font-size="17" font-weight="800" fill="#f8fafc">Python</text>
-    <text x="182" y="37" text-anchor="end" font-family="Consolas, Menlo, monospace" font-size="10" fill="#2dd4bf">42.9%</text>
+    <text x="182" y="37" text-anchor="end" font-family="Consolas, Menlo, monospace" font-size="10" fill="#2dd4bf">45.4%</text>
   </g>
 
   <!-- KPI 4: Stars & Forks -->
