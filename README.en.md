@@ -114,17 +114,19 @@ I'm a **Systems Engineering** student at the **University of Cartagena** (Colomb
 |:-:|---|---|---|
 | `01` | [**matriz-mitre-attack-react**](https://github.com/codeuserbelike/matriz-mitre-attack-react) · [**Live Demo**](https://codeuserbelike.github.io/matriz-mitre-attack-react/) | Interactive **MITRE ATT&CK** matrix (6 tactics, 14 techniques) unifying 8 security repos with coverage gap simulation, NIST SOC playbooks & Navigator JSON | `React` `TypeScript` `MITRE ATT&CK` `SOC` |
 | `02` | [**consola-ciberseguridad-react**](https://github.com/codeuserbelike/consola-ciberseguridad-react) · [**Live Demo**](https://codeuserbelike.github.io/consola-ciberseguridad-react/) | 100% browser-local AppSec console: password entropy analyzer + CSPRNG, JWT inspector, OWASP headers auditor & CSP builder | `React` `TypeScript` `OWASP` `Vitest` |
-| `03` | [**simulador-firewall-waf-python**](https://github.com/codeuserbelike/simulador-firewall-waf-python) | Pure ASGI **FastAPI** Mini-WAF & *Token-Bucket* Rate Limiter blocking SQLi/XSS/LFI/IMDS SSRF with anti-evasion & `BLOCK`/`MONITOR` modes | `FastAPI` `WAF` `OWASP` `AppSec` |
-| `04` | [**auditor-seguridad-docker-k8s**](https://github.com/codeuserbelike/auditor-seguridad-docker-k8s) | **CIS Docker v1.6 & Kubernetes v1.8** static auditor (15 controls: root, `privileged`, `hostNetwork`, `:latest`, limits, secrets) + HTML + CI gate | `Docker` `Kubernetes` `CIS` `DevSecOps` |
-| `05` | [**motor-reglas-siem-yaml**](https://github.com/codeuserbelike/motor-reglas-siem-yaml) | **Detection-as-Code** Sigma-style YAML SIEM engine (CloudTrail, Password Spraying, MFA Fatigue, DNS Tunneling) mapped to **MITRE ATT&CK** | `Python` `YAML` `Sigma` `MITRE ATT&CK` |
-| `06` | [**escaner-dependencias-sbom**](https://github.com/codeuserbelike/escaner-dependencias-sbom) | **CycloneDX 1.5 SBOM** generator & **CVE/CVSS v3.1** dependency auditor across PyPI, npm & Maven (Log4Shell, Spring4Shell) + HTML + CI gate | `Python` `CycloneDX` `SBOM` `DevSecOps` |
-| `07` | [**gestor-cifrado-archivos-aes**](https://github.com/codeuserbelike/gestor-cifrado-archivos-aes) | Authenticated **AES-256-GCM** + **Scrypt KDF** file encryption CLI, `.aenc` AAD tamper-proof container & **HMAC-SHA256** manifests | `Python` `AES-256-GCM` `Scrypt` `Crypto` |
-| `08` | [**auditor-seguridad-aws-iam**](https://github.com/codeuserbelike/auditor-seguridad-aws-iam) | CSPM/IaC auditor for **AWS IAM** policies & **Terraform** (S3, SG, RDS, CloudTrail) mapped to **CIS AWS v3.0** + HTML + Bandit SAST | `AWS` `Terraform` `CIS` `DevSecOps` |
-| `09` | [**detector-phishing-urls-ml**](https://github.com/codeuserbelike/detector-phishing-urls-ml) | Banking phishing URL detector with 16 lexical features, Levenshtein (typosquatting) & `HistGradientBoosting` (`ROC-AUC 0.98`, CLI) | `Python` `scikit-learn` `AppSec` `ML` |
-| `10` | [**auditor-seguridad-owasp**](https://github.com/codeuserbelike/auditor-seguridad-owasp) | OWASP Top 10 AppSec auditor (HTTP headers, JWT `alg:none`/weak secrets/PII & static secret scanner with Shannon entropy) + HTML + Bandit | `Python` `OWASP` `AppSec` `JWT` |
-| `11` | [**escaner-red-auditoria-tls**](https://github.com/codeuserbelike/escaner-red-auditoria-tls) | Concurrent loopback-only (`127.0.0.1`) port scanner & TLS/X.509 posture auditor (protocols, ciphers, expirations) + HTML report | `Python` `Sockets` `TLS/X.509` `Blue Team` |
-| `12` | [**analizador-logs-seguridad**](https://github.com/codeuserbelike/analizador-logs-seguridad) | Python & SQL SIEM/SOC log analyzer: detects brute force (`T1110`), SQLi/XSS (`T1190`), scanning (`T1595`) & exfiltration (`T1530`) mapped to **MITRE ATT&CK** | `Python` `SQL` `MITRE ATT&CK` `SOC` |
-| `13` | [**park-net-backend**](https://github.com/codeuserbelike/park-net-backend) | Threat modeling with **OWASP Threat Dragon**, JWT authentication, role-based access control & bcrypt hashing | `OWASP` `JWT` `bcrypt` `FastAPI` |
+| `03` | [**auditor-privacidad-pii-dlpscan**](https://github.com/codeuserbelike/auditor-privacidad-pii-dlpscan) | Colombian PII DLP scanner & anonymizer (**Ley 1581 / PCI-DSS**: Luhn cards, DIAN mod-11 NIT, **HMAC-SHA256** pseudonymization, 0 residual leaks) + HTML | `Python` `DLP` `PCI-DSS` `Ley 1581` |
+| `04` | [**detector-beaconing-red-python**](https://github.com/codeuserbelike/detector-beaconing-red-python) | Statistical network threat hunting: detects **C2 Beaconing** (`T1071.001`, F1 `1.00`) via jitter/CV & **DGA** (`T1568.002`, F1 `0.96`) with 0% FPR | `Python` `NetFlow` `MITRE ATT&CK` `DGA` |
+| `05` | [**simulador-firewall-waf-python**](https://github.com/codeuserbelike/simulador-firewall-waf-python) | Pure ASGI **FastAPI** Mini-WAF & *Token-Bucket* Rate Limiter blocking SQLi/XSS/LFI/IMDS SSRF with anti-evasion & `BLOCK`/`MONITOR` modes | `FastAPI` `WAF` `OWASP` `AppSec` |
+| `06` | [**auditor-seguridad-docker-k8s**](https://github.com/codeuserbelike/auditor-seguridad-docker-k8s) | **CIS Docker v1.6 & Kubernetes v1.8** static auditor (15 controls: root, `privileged`, `hostNetwork`, `:latest`, limits, secrets) + HTML + CI gate | `Docker` `Kubernetes` `CIS` `DevSecOps` |
+| `07` | [**motor-reglas-siem-yaml**](https://github.com/codeuserbelike/motor-reglas-siem-yaml) | **Detection-as-Code** Sigma-style YAML SIEM engine (CloudTrail, Password Spraying, MFA Fatigue, DNS Tunneling) mapped to **MITRE ATT&CK** | `Python` `YAML` `Sigma` `MITRE ATT&CK` |
+| `08` | [**escaner-dependencias-sbom**](https://github.com/codeuserbelike/escaner-dependencias-sbom) | **CycloneDX 1.5 SBOM** generator & **CVE/CVSS v3.1** dependency auditor across PyPI, npm & Maven (Log4Shell, Spring4Shell) + HTML + CI gate | `Python` `CycloneDX` `SBOM` `DevSecOps` |
+| `09` | [**gestor-cifrado-archivos-aes**](https://github.com/codeuserbelike/gestor-cifrado-archivos-aes) | Authenticated **AES-256-GCM** + **Scrypt KDF** file encryption CLI, `.aenc` AAD tamper-proof container & **HMAC-SHA256** manifests | `Python` `AES-256-GCM` `Scrypt` `Crypto` |
+| `10` | [**auditor-seguridad-aws-iam**](https://github.com/codeuserbelike/auditor-seguridad-aws-iam) | CSPM/IaC auditor for **AWS IAM** policies & **Terraform** (S3, SG, RDS, CloudTrail) mapped to **CIS AWS v3.0** + HTML + Bandit SAST | `AWS` `Terraform` `CIS` `DevSecOps` |
+| `11` | [**detector-phishing-urls-ml**](https://github.com/codeuserbelike/detector-phishing-urls-ml) | Banking phishing URL detector with 16 lexical features, Levenshtein (typosquatting) & `HistGradientBoosting` (`ROC-AUC 0.98`, CLI) | `Python` `scikit-learn` `AppSec` `ML` |
+| `12` | [**auditor-seguridad-owasp**](https://github.com/codeuserbelike/auditor-seguridad-owasp) | OWASP Top 10 AppSec auditor (HTTP headers, JWT `alg:none`/weak secrets/PII & static secret scanner with Shannon entropy) + HTML + Bandit | `Python` `OWASP` `AppSec` `JWT` |
+| `13` | [**escaner-red-auditoria-tls**](https://github.com/codeuserbelike/escaner-red-auditoria-tls) | Concurrent loopback-only (`127.0.0.1`) port scanner & TLS/X.509 posture auditor (protocols, ciphers, expirations) + HTML report | `Python` `Sockets` `TLS/X.509` `Blue Team` |
+| `14` | [**analizador-logs-seguridad**](https://github.com/codeuserbelike/analizador-logs-seguridad) | Python & SQL SIEM/SOC log analyzer: detects brute force (`T1110`), SQLi/XSS (`T1190`), scanning (`T1595`) & exfiltration (`T1530`) mapped to **MITRE ATT&CK** | `Python` `SQL` `MITRE ATT&CK` `SOC` |
+| `15` | [**park-net-backend**](https://github.com/codeuserbelike/park-net-backend) | Threat modeling with **OWASP Threat Dragon**, JWT authentication, role-based access control & bcrypt hashing | `OWASP` `JWT` `bcrypt` `FastAPI` |
 
 ### Backend & Cloud (AWS / Java / Python)
 
@@ -150,6 +152,30 @@ I'm a **Systems Engineering** student at the **University of Cartagena** (Colomb
 
 - **AWS Academy Graduate – Cloud Developing** · Amazon Web Services (AWS) · `2026`
 - **AWS Academy Graduate – Cloud Foundations** · Amazon Web Services (AWS) · `2024`
+
+### GitHub Metrics
+
+<div align="center">
+  <img src="./assets/generated/stats.en.svg" alt="Orlando Mo Chen GitHub Statistics" width="49%"/>
+  <img src="./assets/generated/languages.en.svg" alt="Most Used GitHub Languages" width="49%"/>
+</div>
+
+### Recent Activity
+
+<!--recent:start-->
+| Repository | Latest activity | Updated |
+|---|---|:-:|
+| [**ab-testing-campanas-bancarias**](https://github.com/codeuserbelike/ab-testing-campanas-bancarias)<br/><sub>`Python`</sub> | `v1.0.0` · Framework Estadístico de A/B Testing Bancario | `2026-12-23` |
+| [**data-warehouse-bancario-sql**](https://github.com/codeuserbelike/data-warehouse-bancario-sql)<br/><sub>`Python`</sub> | `v1.0.0` · Data Warehouse Bancario Kimball con SCD Tipo 2 | `2026-12-23` |
+| [**gestor-cifrado-archivos-aes**](https://github.com/codeuserbelike/gestor-cifrado-archivos-aes)<br/><sub>`Python`</sub> | `v1.0.0` · Gestor de Cifrado Autenticado AES-256-GCM | `2026-12-23` |
+| [**escaner-dependencias-sbom**](https://github.com/codeuserbelike/escaner-dependencias-sbom)<br/><sub>`Python`</sub> | `v1.0.0` · Generador SBOM CycloneDX 1.5 & Auditor de CVEs | `2026-12-23` |
+| [**motor-reglas-siem-yaml**](https://github.com/codeuserbelike/motor-reglas-siem-yaml)<br/><sub>`Python`</sub> | `v1.0.0` · Motor SIEM Detection-as-Code en YAML (Sigma) | `2026-12-23` |
+| [**auditor-seguridad-docker-k8s**](https://github.com/codeuserbelike/auditor-seguridad-docker-k8s)<br/><sub>`Python`</sub> | `v1.0.0` · Auditor CIS Docker v1.6 & Kubernetes v1.8 | `2026-12-23` |
+
+<sub>Automatically synced via GitHub Actions · 2026-12-23</sub>
+<!--recent:end-->
+
+<br/>
 
 <div align="center">
   <picture>
