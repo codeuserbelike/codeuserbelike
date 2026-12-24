@@ -165,14 +165,14 @@ I'm a **Systems Engineering** student at the **University of Cartagena** (Colomb
 <!--recent:start-->
 | Repository | Latest activity | Updated |
 |---|---|:-:|
-| [**simulador-credito-react**](https://github.com/codeuserbelike/simulador-credito-react)<br/><sub>`TypeScript`</sub> | `PR #6` · Pull request | `2026-12-23` |
+| [**simulador-credito-react**](https://github.com/codeuserbelike/simulador-credito-react)<br/><sub>`TypeScript`</sub> | `push` · Simulador interactivo de crédito y riesgo en React + TypeScript con convers… | `2026-12-24` |
+| [**consola-ciberseguridad-react**](https://github.com/codeuserbelike/consola-ciberseguridad-react)<br/><sub>`TypeScript`</sub> | `PR #1` · Pull request | `2026-12-24` |
+| [**pipeline-datos-aws-serverless**](https://github.com/codeuserbelike/pipeline-datos-aws-serverless)<br/><sub>`Python`</sub> | Pipeline ETL serverless en AWS (S3 Raw, AWS Lambda, S3 Curated/Quarantine… | `2026-12-24` |
+| [**dashboard-financiero-react**](https://github.com/codeuserbelike/dashboard-financiero-react)<br/><sub>`TypeScript`</sub> | `PR #8` · Pull request | `2026-12-24` |
+| [**matriz-mitre-attack-react**](https://github.com/codeuserbelike/matriz-mitre-attack-react)<br/><sub>`TypeScript`</sub> | Matriz interactiva MITRE ATT&CK y Playbooks SOC en React + TypeScript conec… | `2026-12-23` |
 | [**park-net-frontend**](https://github.com/codeuserbelike/park-net-frontend)<br/><sub>`Vue`</sub> | Frontend en Vue.js para Park-Net, aplicación web de gestión de parqueaderos… | `2026-12-23` |
-| [**prediccion-abandono-clientes**](https://github.com/codeuserbelike/prediccion-abandono-clientes)<br/><sub>`Jupyter Notebook`</sub> | Modelo de Machine Learning (CRISP-DM) para predicción de abandono de client… | `2026-12-23` |
-| [**conciliacion-bancaria-excel**](https://github.com/codeuserbelike/conciliacion-bancaria-excel)<br/><sub>`Python`</sub> | Motor multipaso de conciliación bancaria en Python y generación de reporte… | `2026-12-23` |
-| [**calidad-datos-bancarios-sql**](https://github.com/codeuserbelike/calidad-datos-bancarios-sql)<br/><sub>`Python`</sub> | Framework de Calidad de Datos bancarios en Python y SQL sobre 5 dimensiones… | `2026-12-23` |
-| [**pronostico-demanda-cajeros-ml**](https://github.com/codeuserbelike/pronostico-demanda-cajeros-ml)<br/><sub>`Python`</sub> | Pronóstico de demanda de efectivo en cajeros ATM con series de tiempo, spli… | `2026-12-23` |
 
-<sub>Automatically synced via GitHub Actions · 2026-12-23</sub>
+<sub>Automatically synced via GitHub Actions · 2026-12-24</sub>
 <!--recent:end-->
 
 <br/>
