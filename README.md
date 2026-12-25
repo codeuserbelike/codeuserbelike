@@ -179,10 +179,10 @@ Soy estudiante de **Ingeniería de Sistemas** en la **Universidad de Cartagena**
 | Repositorio | Última actividad | Actualizado |
 |---|---|:-:|
 | [**firewall-seguridad-llm-promptguard**](https://github.com/codeuserbelike/firewall-seguridad-llm-promptguard)<br/><sub>`Python`</sub> | `v1.0.0` · Firewall OWASP LLM Top 10 (PromptGuard) | `2026-12-25` |
-| [**monitor-drift-modelos-mlops**](https://github.com/codeuserbelike/monitor-drift-modelos-mlops)<br/><sub>`Python`</sub> | `v1.0.0` · Monitor MLOps de Drift y Riesgo de Modelos (SR 11-7) | `2026-12-25` |
+| [**monitor-drift-modelos-mlops**](https://github.com/codeuserbelike/monitor-drift-modelos-mlops)<br/><sub>`Python`</sub> | `push` · Monitoreo MLOps de Data & Concept Drift (PSI, KS, Jensen-Shannon, SR 11-7)… | `2026-12-25` |
 | [**codeuserbelike.github.io**](https://github.com/codeuserbelike/codeuserbelike.github.io)<br/><sub>`JavaScript`</sub> | Portafolio web personal de Orlando Mo Chen — Analítica de Datos, Backend y… | `2026-12-25` |
-| [**park-net-frontend**](https://github.com/codeuserbelike/park-net-frontend)<br/><sub>`Vue`</sub> | `PR #20` · Pull request | `2026-12-25` |
-| [**dashboard-financiero-react**](https://github.com/codeuserbelike/dashboard-financiero-react)<br/><sub>`TypeScript`</sub> | Dashboard financiero interactivo en React 18, TypeScript, Tailwind CSS y Re… | `2026-12-25` |
+| [**park-net-frontend**](https://github.com/codeuserbelike/park-net-frontend)<br/><sub>`Vue`</sub> | `push` · Frontend en Vue.js para Park-Net, aplicación web de gestión de parqueaderos… | `2026-12-25` |
+| [**dashboard-financiero-react**](https://github.com/codeuserbelike/dashboard-financiero-react)<br/><sub>`TypeScript`</sub> | `push` · Dashboard financiero interactivo en React 18, TypeScript, Tailwind CSS y Re… | `2026-12-25` |
 | [**simulador-credito-react**](https://github.com/codeuserbelike/simulador-credito-react)<br/><sub>`TypeScript`</sub> | Simulador interactivo de crédito y riesgo en React + TypeScript con convers… | `2026-12-25` |
 
 <sub>Sincronizado automáticamente vía GitHub Actions · 2026-12-25</sub>
