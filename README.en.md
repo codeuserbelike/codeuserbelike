@@ -178,14 +178,14 @@ I'm a **Systems Engineering** student at the **University of Cartagena** (Colomb
 <!--recent:start-->
 | Repository | Latest activity | Updated |
 |---|---|:-:|
-| [**simulador-credito-react**](https://github.com/codeuserbelike/simulador-credito-react)<br/><sub>`TypeScript`</sub> | `push` · Simulador interactivo de crédito y riesgo en React + TypeScript con convers… | `2026-12-24` |
-| [**consola-ciberseguridad-react**](https://github.com/codeuserbelike/consola-ciberseguridad-react)<br/><sub>`TypeScript`</sub> | `PR #1` · Pull request | `2026-12-24` |
-| [**pipeline-datos-aws-serverless**](https://github.com/codeuserbelike/pipeline-datos-aws-serverless)<br/><sub>`Python`</sub> | Pipeline ETL serverless en AWS (S3 Raw, AWS Lambda, S3 Curated/Quarantine… | `2026-12-24` |
-| [**dashboard-financiero-react**](https://github.com/codeuserbelike/dashboard-financiero-react)<br/><sub>`TypeScript`</sub> | `PR #8` · Pull request | `2026-12-24` |
-| [**matriz-mitre-attack-react**](https://github.com/codeuserbelike/matriz-mitre-attack-react)<br/><sub>`TypeScript`</sub> | Matriz interactiva MITRE ATT&CK y Playbooks SOC en React + TypeScript conec… | `2026-12-23` |
-| [**park-net-frontend**](https://github.com/codeuserbelike/park-net-frontend)<br/><sub>`Vue`</sub> | Frontend en Vue.js para Park-Net, aplicación web de gestión de parqueaderos… | `2026-12-23` |
+| [**firewall-seguridad-llm-promptguard**](https://github.com/codeuserbelike/firewall-seguridad-llm-promptguard)<br/><sub>`Python`</sub> | `v1.0.0` · Firewall OWASP LLM Top 10 (PromptGuard) | `2026-12-25` |
+| [**monitor-drift-modelos-mlops**](https://github.com/codeuserbelike/monitor-drift-modelos-mlops)<br/><sub>`Python`</sub> | `v1.0.0` · Monitor MLOps de Drift y Riesgo de Modelos (SR 11-7) | `2026-12-25` |
+| [**codeuserbelike.github.io**](https://github.com/codeuserbelike/codeuserbelike.github.io)<br/><sub>`JavaScript`</sub> | Portafolio web personal de Orlando Mo Chen — Analítica de Datos, Backend y… | `2026-12-25` |
+| [**park-net-frontend**](https://github.com/codeuserbelike/park-net-frontend)<br/><sub>`Vue`</sub> | `PR #20` · Pull request | `2026-12-25` |
+| [**dashboard-financiero-react**](https://github.com/codeuserbelike/dashboard-financiero-react)<br/><sub>`TypeScript`</sub> | Dashboard financiero interactivo en React 18, TypeScript, Tailwind CSS y Re… | `2026-12-25` |
+| [**simulador-credito-react**](https://github.com/codeuserbelike/simulador-credito-react)<br/><sub>`TypeScript`</sub> | Simulador interactivo de crédito y riesgo en React + TypeScript con convers… | `2026-12-25` |
 
-<sub>Automatically synced via GitHub Actions · 2026-12-24</sub>
+<sub>Automatically synced via GitHub Actions · 2026-12-25</sub>
 <!--recent:end-->
 
 <br/>
