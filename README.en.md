@@ -180,14 +180,14 @@ I'm a **Systems Engineering** student at the **University of Cartagena** (Colomb
 <!--recent:start-->
 | Repository | Latest activity | Updated |
 |---|---|:-:|
-| [**motor-correlacion-fraude-grafos**](https://github.com/codeuserbelike/motor-correlacion-fraude-grafos)<br/><sub>`Python`</sub> | `v1.0.0` · Motor AML y Correlación de Fraude con Grafos | `2026-12-27` |
-| [**codeuserbelike.github.io**](https://github.com/codeuserbelike/codeuserbelike.github.io)<br/><sub>`JavaScript`</sub> | Portafolio web personal de Orlando Mo Chen — Analítica de Datos, Backend y… | `2026-12-27` |
+| [**pipeline-etl-medallion-sql**](https://github.com/codeuserbelike/pipeline-etl-medallion-sql)<br/><sub>`Python`</sub> | `v1.0.0` · Pipeline ETL Medallion Lakehouse (Bronze → Silver → Gold) | `2026-12-28` |
+| [**codeuserbelike.github.io**](https://github.com/codeuserbelike/codeuserbelike.github.io)<br/><sub>`JavaScript`</sub> | Portafolio web personal de Orlando Mo Chen — Analítica de Datos, Backend y… | `2026-12-28` |
+| [**motor-correlacion-fraude-grafos**](https://github.com/codeuserbelike/motor-correlacion-fraude-grafos)<br/><sub>`Python`</sub> | `v1.0.0` · Motor AML y Correlación de Fraude con Grafos | `2026-12-28` |
 | [**Bot-Telegram**](https://github.com/codeuserbelike/Bot-Telegram)<br/><sub>`JavaScript`</sub> | `v1.0.0` · Bot de Telegram Evaluador con Gemini API | `2026-12-27` |
 | [**park-net-backend**](https://github.com/codeuserbelike/park-net-backend)<br/><sub>`Python`</sub> | `v1.0.0` · Park-Net Backend API (FastAPI) | `2026-12-27` |
 | [**escaner-red-auditoria-tls**](https://github.com/codeuserbelike/escaner-red-auditoria-tls)<br/><sub>`Python`</sub> | `v1.0.0` · Escáner de Red Loopback y Auditoría TLS/X.509 | `2026-12-27` |
-| [**auditor-seguridad-owasp**](https://github.com/codeuserbelike/auditor-seguridad-owasp)<br/><sub>`Python`</sub> | `v1.0.0` · Auditor AppSec OWASP Top 10 | `2026-12-27` |
 
-<sub>Automatically synced via GitHub Actions · 2026-12-27</sub>
+<sub>Automatically synced via GitHub Actions · 2026-12-28</sub>
 <!--recent:end-->
 
 <br/>
