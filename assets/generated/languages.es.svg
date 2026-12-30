@@ -33,12 +33,12 @@
   <!-- Stacked Language Bar -->
   <rect x="20" y="52" width="400" height="13" rx="6.5" fill="#1e293b"/>
   <g clip-path="url(#langBarClip)">
-    <rect x="20.00" y="52" width="202.10" height="13" fill="#38bdf8"/>
-    <rect x="223.60" y="52" width="111.30" height="13" fill="#fb923c"/>
-    <rect x="336.40" y="52" width="32.50" height="13" fill="#3b82f6"/>
-    <rect x="370.40" y="52" width="20.50" height="13" fill="#a78bfa"/>
-    <rect x="392.40" y="52" width="10.50" height="13" fill="#facc15"/>
-    <rect x="404.40" y="52" width="15.60" height="13" fill="#64748b"/>
+    <rect x="20.00" y="52" width="204.50" height="13" fill="#38bdf8"/>
+    <rect x="226.00" y="52" width="110.10" height="13" fill="#fb923c"/>
+    <rect x="337.60" y="52" width="32.10" height="13" fill="#3b82f6"/>
+    <rect x="371.20" y="52" width="20.10" height="13" fill="#a78bfa"/>
+    <rect x="392.80" y="52" width="10.50" height="13" fill="#facc15"/>
+    <rect x="404.80" y="52" width="15.20" height="13" fill="#64748b"/>
   </g>
 
   <!-- Top Languages Legend -->
@@ -46,25 +46,25 @@
     <rect width="194" height="22" rx="6" fill="#0f172a" fill-opacity="0.78" stroke="#1e293b" stroke-width="0.9"/>
     <circle cx="12" cy="11" r="4" fill="#38bdf8"/>
     <text x="23" y="14.5" font-family="Segoe UI, Ubuntu, Helvetica, Arial, sans-serif" font-size="11" font-weight="600" fill="#e2e8f0">Python</text>
-    <text x="184" y="14.5" text-anchor="end" font-family="Consolas, Menlo, monospace" font-size="10.5" fill="#94a3b8">50.9%</text>
+    <text x="184" y="14.5" text-anchor="end" font-family="Consolas, Menlo, monospace" font-size="10.5" fill="#94a3b8">51.5%</text>
   </g>
   <g transform="translate(226, 77)">
     <rect width="194" height="22" rx="6" fill="#0f172a" fill-opacity="0.78" stroke="#1e293b" stroke-width="0.9"/>
     <circle cx="12" cy="11" r="4" fill="#fb923c"/>
     <text x="23" y="14.5" font-family="Segoe UI, Ubuntu, Helvetica, Arial, sans-serif" font-size="11" font-weight="600" fill="#e2e8f0">Jupyter</text>
-    <text x="184" y="14.5" text-anchor="end" font-family="Consolas, Menlo, monospace" font-size="10.5" fill="#94a3b8">28.2%</text>
+    <text x="184" y="14.5" text-anchor="end" font-family="Consolas, Menlo, monospace" font-size="10.5" fill="#94a3b8">27.9%</text>
   </g>
   <g transform="translate(20, 104)">
     <rect width="194" height="22" rx="6" fill="#0f172a" fill-opacity="0.78" stroke="#1e293b" stroke-width="0.9"/>
     <circle cx="12" cy="11" r="4" fill="#3b82f6"/>
     <text x="23" y="14.5" font-family="Segoe UI, Ubuntu, Helvetica, Arial, sans-serif" font-size="11" font-weight="600" fill="#e2e8f0">TypeScript</text>
-    <text x="184" y="14.5" text-anchor="end" font-family="Consolas, Menlo, monospace" font-size="10.5" fill="#94a3b8">8.5%</text>
+    <text x="184" y="14.5" text-anchor="end" font-family="Consolas, Menlo, monospace" font-size="10.5" fill="#94a3b8">8.4%</text>
   </g>
   <g transform="translate(226, 104)">
     <rect width="194" height="22" rx="6" fill="#0f172a" fill-opacity="0.78" stroke="#1e293b" stroke-width="0.9"/>
     <circle cx="12" cy="11" r="4" fill="#a78bfa"/>
     <text x="23" y="14.5" font-family="Segoe UI, Ubuntu, Helvetica, Arial, sans-serif" font-size="11" font-weight="600" fill="#e2e8f0">CSS</text>
-    <text x="184" y="14.5" text-anchor="end" font-family="Consolas, Menlo, monospace" font-size="10.5" fill="#94a3b8">5.5%</text>
+    <text x="184" y="14.5" text-anchor="end" font-family="Consolas, Menlo, monospace" font-size="10.5" fill="#94a3b8">5.4%</text>
   </g>
   <g transform="translate(20, 131)">
     <rect width="194" height="22" rx="6" fill="#0f172a" fill-opacity="0.78" stroke="#1e293b" stroke-width="0.9"/>
@@ -76,7 +76,7 @@
     <rect width="194" height="22" rx="6" fill="#0f172a" fill-opacity="0.78" stroke="#1e293b" stroke-width="0.9"/>
     <circle cx="12" cy="11" r="4" fill="#64748b"/>
     <text x="23" y="14.5" font-family="Segoe UI, Ubuntu, Helvetica, Arial, sans-serif" font-size="11" font-weight="600" fill="#e2e8f0">Otros</text>
-    <text x="184" y="14.5" text-anchor="end" font-family="Consolas, Menlo, monospace" font-size="10.5" fill="#94a3b8">3.9%</text>
+    <text x="184" y="14.5" text-anchor="end" font-family="Consolas, Menlo, monospace" font-size="10.5" fill="#94a3b8">3.8%</text>
   </g>
 
   <!-- Footer -->
