@@ -182,14 +182,14 @@ Soy estudiante de **Ingeniería de Sistemas** en la **Universidad de Cartagena**
 <!--recent:start-->
 | Repositorio | Última actividad | Actualizado |
 |---|---|:-:|
+| [**simulador-respuestas-incidentes-soar**](https://github.com/codeuserbelike/simulador-respuestas-incidentes-soar)<br/><sub>`Python`</sub> | `v1.0.0` · Motor SOAR de Respuesta a Incidentes (NIST SP 800-61) | `2026-12-30` |
+| [**codeuserbelike.github.io**](https://github.com/codeuserbelike/codeuserbelike.github.io)<br/><sub>`JavaScript`</sub> | `push` · Portafolio web personal de Orlando Mo Chen — Analítica de Datos, Backend y… | `2026-12-30` |
 | [**auditor-rbac-zerotrust-python**](https://github.com/codeuserbelike/auditor-rbac-zerotrust-python)<br/><sub>`Python`</sub> | `create` · branch `main` | `2026-12-29` |
-| [**codeuserbelike.github.io**](https://github.com/codeuserbelike/codeuserbelike.github.io)<br/><sub>`JavaScript`</sub> | `push` · Portafolio web personal de Orlando Mo Chen — Analítica de Datos, Backend y… | `2026-12-29` |
 | [**pipeline-etl-medallion-sql**](https://github.com/codeuserbelike/pipeline-etl-medallion-sql)<br/><sub>`Python`</sub> | `create` · branch `main` | `2026-12-29` |
 | [**simulador-firewall-waf-python**](https://github.com/codeuserbelike/simulador-firewall-waf-python)<br/><sub>`Python`</sub> | Mini-WAF ASGI en FastAPI y Rate Limiter Token Bucket en Python: bloqueo SQL… | `2026-12-29` |
 | [**motor-correlacion-fraude-grafos**](https://github.com/codeuserbelike/motor-correlacion-fraude-grafos)<br/><sub>`Python`</sub> | `create` · branch `main` | `2026-12-28` |
-| [**Bot-Telegram**](https://github.com/codeuserbelike/Bot-Telegram)<br/><sub>`JavaScript`</sub> | `v1.0.0` · Bot de Telegram Evaluador con Gemini API | `2026-12-27` |
 
-<sub>Sincronizado automáticamente vía GitHub Actions · 2026-12-29</sub>
+<sub>Sincronizado automáticamente vía GitHub Actions · 2026-12-30</sub>
 <!--recent:end-->
 
 <br/>
