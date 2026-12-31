@@ -183,12 +183,12 @@ I'm a **Systems Engineering** student at the **University of Cartagena** (Colomb
 <!--recent:start-->
 | Repository | Latest activity | Updated |
 |---|---|:-:|
+| [**consola-ciberseguridad-react**](https://github.com/codeuserbelike/consola-ciberseguridad-react)<br/><sub>`TypeScript`</sub> | Consola AppSec 100% en navegador (React + TypeScript): analizador/generador… | `2026-12-31` |
+| [**deteccion-fraude-transacciones**](https://github.com/codeuserbelike/deteccion-fraude-transacciones)<br/><sub>`Python`</sub> | Detección de fraude en transacciones bancarias con SQL Window Functions, Is… | `2026-12-31` |
+| [**pipeline-datos-aws-serverless**](https://github.com/codeuserbelike/pipeline-datos-aws-serverless)<br/><sub>`Python`</sub> | Pipeline ETL serverless en AWS (S3 Raw, AWS Lambda, S3 Curated/Quarantine… | `2026-12-31` |
 | [**auditor-contratos-api-openapi**](https://github.com/codeuserbelike/auditor-contratos-api-openapi)<br/><sub>`Python`</sub> | `v1.0.0` · Auditor OpenAPI 3.1 / OWASP API Security Top 10 (2023) | `2026-12-31` |
 | [**codeuserbelike.github.io**](https://github.com/codeuserbelike/codeuserbelike.github.io)<br/><sub>`JavaScript`</sub> | `push` · Portafolio web personal de Orlando Mo Chen — Analítica de Datos, Backend y… | `2026-12-31` |
 | [**dashboard-financiero-react**](https://github.com/codeuserbelike/dashboard-financiero-react)<br/><sub>`TypeScript`</sub> | `push` · Dashboard financiero interactivo en React 18, TypeScript, Tailwind CSS y Re… | `2026-12-31` |
-| [**simulador-respuestas-incidentes-soar**](https://github.com/codeuserbelike/simulador-respuestas-incidentes-soar)<br/><sub>`Python`</sub> | `create` · branch `main` | `2026-12-30` |
-| [**auditor-rbac-zerotrust-python**](https://github.com/codeuserbelike/auditor-rbac-zerotrust-python)<br/><sub>`Python`</sub> | `create` · branch `main` | `2026-12-29` |
-| [**pipeline-etl-medallion-sql**](https://github.com/codeuserbelike/pipeline-etl-medallion-sql)<br/><sub>`Python`</sub> | `create` · branch `main` | `2026-12-29` |
 
 <sub>Automatically synced via GitHub Actions · 2026-12-31</sub>
 <!--recent:end-->
