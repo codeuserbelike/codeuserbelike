@@ -81,6 +81,6 @@
 
   <!-- Footer -->
   <circle cx="25" cy="170.5" r="3" fill="#38bdf8"/>
-  <text x="34" y="174" font-family="Consolas, Menlo, monospace" font-size="10" fill="#94a3b8">Basado en 39 repos analizados</text>
+  <text x="34" y="174" font-family="Consolas, Menlo, monospace" font-size="10" fill="#94a3b8">Basado en 40 repos analizados</text>
   <text x="420" y="174" text-anchor="end" font-family="Consolas, Menlo, monospace" font-size="9.5" fill="#64748b">github languages api</text>
 </svg>
