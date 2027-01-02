@@ -184,14 +184,14 @@ Soy estudiante de **Ingeniería de Sistemas** en la **Universidad de Cartagena**
 <!--recent:start-->
 | Repositorio | Última actividad | Actualizado |
 |---|---|:-:|
+| [**optimizador-portafolio-riesgo-var**](https://github.com/codeuserbelike/optimizador-portafolio-riesgo-var)<br/><sub>`Python`</sub> | `v1.0.0` · Optimizador de Portafolio y Riesgo de Mercado (VaR/CVaR) | `2027-01-02` |
+| [**codeuserbelike.github.io**](https://github.com/codeuserbelike/codeuserbelike.github.io)<br/><sub>`JavaScript`</sub> | `push` · Portafolio web personal de Orlando Mo Chen — Analítica de Datos, Backend y… | `2027-01-02` |
 | [**monitor-drift-modelos-mlops**](https://github.com/codeuserbelike/monitor-drift-modelos-mlops)<br/><sub>`Python`</sub> | `push` · Monitoreo MLOps de Data & Concept Drift (PSI, KS, Jensen-Shannon, SR 11-7)… | `2027-01-01` |
 | [**firewall-seguridad-llm-promptguard**](https://github.com/codeuserbelike/firewall-seguridad-llm-promptguard)<br/><sub>`Python`</sub> | `push` · Firewall bidireccional de seguridad para LLMs en FastAPI (OWASP LLM Top 10)… | `2027-01-01` |
 | [**escaner-dependencias-sbom**](https://github.com/codeuserbelike/escaner-dependencias-sbom)<br/><sub>`Python`</sub> | Generador de SBOM CycloneDX 1.5 y auditor offline de CVEs/CVSS v3.1 sobre r… | `2026-12-31` |
 | [**api-billetera-digital**](https://github.com/codeuserbelike/api-billetera-digital)<br/><sub>`Java`</sub> | API REST de billetera digital en Java 21, Spring Boot, PostgreSQL, Flyway… | `2026-12-31` |
-| [**consola-ciberseguridad-react**](https://github.com/codeuserbelike/consola-ciberseguridad-react)<br/><sub>`TypeScript`</sub> | Consola AppSec 100% en navegador (React + TypeScript): analizador/generador… | `2026-12-31` |
-| [**deteccion-fraude-transacciones**](https://github.com/codeuserbelike/deteccion-fraude-transacciones)<br/><sub>`Python`</sub> | Detección de fraude en transacciones bancarias con SQL Window Functions, Is… | `2026-12-31` |
 
-<sub>Sincronizado automáticamente vía GitHub Actions · 2027-01-01</sub>
+<sub>Sincronizado automáticamente vía GitHub Actions · 2027-01-02</sub>
 <!--recent:end-->
 
 <br/>
